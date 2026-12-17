@@ -2,17 +2,17 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.3.1
+## VisionX 0.3.2
 
-**[下载 APK（88.2 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.1/VisionX-0.3.1-c4b1fcab.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.3.1)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（90.5 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.2/VisionX-0.3.2-bb7b0a78.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.3.2)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-使用 0.2.3 至 0.3.0 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
+使用 0.2.3 至 0.3.1 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
 
 ### 这次更新了什么
 
-- **VR 观影**　原生点播支持 VR180、360°、等距鱼眼 190° 和 200°。按片源信息或标题标记识别，可手动选择单眼、左右或上下排列，交换眼序并微调画面大小。
-- **躺姿巨幕**　打开普通视频，点上箭头 → 播放设置 → VR 与躺姿，选「平面」「单眼」再进入。坐好或躺好后望向舒适的方向，点「重新居中」。点「回窗口」继续播放。
-- **拖动与续播**　新增 HLS 点播支持，直播仍使用直播控制。实验性 2D 转 3D 若自动关闭，可在播放设置查看最近一次原因、推理耗时、温控等级和丢帧数。
+- **网页影院与夸克网盘**　在「我的 → 实验功能」分别开启，默认均关闭。网页使用站点自带的登录与播放授权。夸克支持只读浏览、原画、可用转码和系统播放器。
+- **电脑接力**　进入 B 站或夸克扫码页，或打开可识别的腾讯登录框。在同一可信 Wi-Fi 内用私人电脑访问 `http://visionx.local:8080`，按头显提示配对，再用手机扫码。接力使用明文 HTTP。默认勾选「信任这台电脑」，可取消或在「我的 → 已信任设备」撤销。腾讯识别不到时请直接在站点登录。
+- **播放体验**　统一图文底栏，调整播放设置字号和三列布局。鱼眼旁可还原格式，躺姿居中与回窗口更容易识别，收藏夹使用白底深字。
 
 ## 播放与空间体验
 
@@ -32,12 +32,12 @@ VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分�
 ## 首次安装或从 0.2.2 升级
 
 1. 用 PICO 浏览器下载上方 APK。
-2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.3.1-c4b1fcab.apk`。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.3.2-bb7b0a78.apk`。
 3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.3.1`，versionCode `12` |
-| 大小 | 88,151,620 字节 |
-| SHA-256 | `c4b1fcabf3ef12065cc89c962abd59f326db14905e309f74bef3c8edce63eea4` |
+| 版本 | `0.3.2`，versionCode `13` |
+| 大小 | 90,490,759 字节 |
+| SHA-256 | `bb7b0a78b31e5e12ff340d1f03778d9d6eed2fd6d438b19d56d6a3eb55ed9de7` |

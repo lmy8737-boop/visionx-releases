@@ -1,1 +1,1 @@
-c4b1fcabf3ef12065cc89c962abd59f326db14905e309f74bef3c8edce63eea4  VisionX-0.3.1-c4b1fcab.apk
+bb7b0a78b31e5e12ff340d1f03778d9d6eed2fd6d438b19d56d6a3eb55ed9de7  VisionX-0.3.2-bb7b0a78.apk

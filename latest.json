@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 12,
-  "versionName": "0.3.1",
-  "tag": "v0.3.1",
+  "versionCode": 13,
+  "versionName": "0.3.2",
+  "tag": "v0.3.2",
   "publishedAt": "2026-12-17",
-  "changelog": "原生点播新增 VR180、360°、鱼眼 190° 与 200°，支持左右或上下立体、眼序互换和画面大小调节。普通视频可在播放设置选择躺姿巨幕，坐好或躺好后点「重新居中」。支持 HLS 点播拖动与续播。2D 转 3D 自动恢复后可查看上次原因和耗时。",
-  "apkName": "VisionX-0.3.1-c4b1fcab.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.1/VisionX-0.3.1-c4b1fcab.apk",
-  "sha256": "c4b1fcabf3ef12065cc89c962abd59f326db14905e309f74bef3c8edce63eea4",
-  "sizeBytes": 88151620
+  "changelog": "在「我的 → 实验功能」按需开启网页影院和夸克网盘，默认均关闭。B 站、夸克和可识别的腾讯扫码框支持电脑接力，配对页默认信任此电脑，可取消或撤销。接力使用明文 HTTP，请只在可信 Wi-Fi 和私人电脑使用。统一窗口、沉浸和躺姿底栏，放大播放设置文字，修正画面格式图标与收藏夹选中态。",
+  "apkName": "VisionX-0.3.2-bb7b0a78.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.2/VisionX-0.3.2-bb7b0a78.apk",
+  "sha256": "bb7b0a78b31e5e12ff340d1f03778d9d6eed2fd6d438b19d56d6a3eb55ed9de7",
+  "sizeBytes": 90490759
 }
