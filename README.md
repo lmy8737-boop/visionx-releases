@@ -1,21 +1,26 @@
-# VisionX Releases（PICO Space Pro 内测分发）
+# VisionX · PICO Space Pro 内测版
 
-本仓库仅用于托管 **VisionX**（面向 PICO Space Pro / PICO OS 6 的原生空间影音客户端）内测安装包（APK）与应用内自升级元数据（`latest.json`），不含源码。
+VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库仅用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## 最新版本：VisionX v0.2.2
+## VisionX 0.2.3
 
-- **直接下载 APK**：[VisionX-0.2.2-adf51eef.apk](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.2.2/VisionX-0.2.2-adf51eef.apk)
-- **发布页**：[GitHub Releases](https://github.com/lmy8737-boop/visionx-releases/releases/latest)
-- **包名**：`cn.orbit.pilimr`（`versionCode=4`，可从 v0.2.0 直接覆盖升级）
-- **SHA-256**：`adf51eeffeb6194fa5aeb32df2ead19bcedf34e16438dcde1110979ad6181645`
+**[下载 APK（42.1 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.2.3/VisionX-0.2.3-f63ec5a9.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.2.3)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-## PICO 头显免电脑安装方式
+- 影院支持前排、中排、后排。进度、暂停和退出影院都在同一层。
+- 轻捏画面呼出控制条，横拖调整进度，左侧竖拖调画面明暗，右侧竖拖调播放器音量。
+- 对支持缓存的视频，可选画质和体积上限。后台下载完成后，MP4 保存在 `Movies/VisionX/`，支持离线续播。
+- 本版开始从 GitHub 检查更新。可选在非计费 Wi-Fi 下自动下载，安装前由用户确认。
 
-1. 在 PICO Space Pro 自带浏览器中打开上方 APK 下载链接（或打开 Releases 页面点击 APK 下载）。
-2. 下载完成后，打开头显的 **文件管理 → 下载 / 安装包**，点击 `VisionX-0.2.2-adf51eef.apk` 安装即可。
+## 在头显上安装
 
-## 应用内 OTA 检查更新地址
+1. 用 PICO 浏览器打开本页，下载上方 APK。
+2. 退出正在播放的 VisionX，打开系统「文件管理」中的「下载」或「安装包」，选择 `VisionX-0.2.3-f63ec5a9.apk`。
+3. 按系统提示确认安装。与 0.2.2 使用相同内测签名，可直接覆盖升级。旧客户端首次切换到 GitHub 更新可用上方安装包。
+4. 后续可在 VisionX「我的」页检查更新。首次安装应用内更新时，按 PICO 提示允许 VisionX 安装应用。
 
-```text
-https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json
-```
+| 安装包信息 | 值 |
+| --- | --- |
+| 包名 | `cn.orbit.pilimr` |
+| 版本 | `0.2.3`，versionCode `5` |
+| 大小 | 42,148,682 字节 |
+| SHA-256 | `f63ec5a9dc2092a603cda176acb9bc116a33ff0105aee75d9f312f4e30d27522` |

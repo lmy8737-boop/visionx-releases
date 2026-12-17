@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 4,
-  "versionName": "0.2.2",
-  "tag": "v0.2.2",
+  "versionCode": 5,
+  "versionName": "0.2.3",
+  "tag": "v0.2.3",
   "publishedAt": "2026-12-17",
-  "changelog": "VisionX v0.2.2（PICO Space Pro 内测版，正式品牌更名 VisionX，支持覆盖升级）",
-  "apkName": "VisionX-0.2.2-adf51eef.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.2.2/VisionX-0.2.2-adf51eef.apk",
-  "sha256": "adf51eeffeb6194fa5aeb32df2ead19bcedf34e16438dcde1110979ad6181645",
-  "sizeBytes": 41367130
+  "changelog": "影院支持前、中、后排和常驻播放控制。改进注视、捏合与冰蓝进度条。按画质和体积后台缓存到 Movies/VisionX，支持离线播放与续播，接入 GitHub 自动更新。",
+  "apkName": "VisionX-0.2.3-f63ec5a9.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.2.3/VisionX-0.2.3-f63ec5a9.apk",
+  "sha256": "f63ec5a9dc2092a603cda176acb9bc116a33ff0105aee75d9f312f4e30d27522",
+  "sizeBytes": 42148682
 }
