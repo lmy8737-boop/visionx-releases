@@ -1,0 +1,12 @@
+{
+  "packageName": "cn.orbit.pilimr",
+  "versionCode": 2,
+  "versionName": "0.2.0",
+  "tag": "v0.2.0",
+  "publishedAt": "2026-12-17",
+  "changelog": "PICO Space Pro 第三方空间 B 站客户端内测版 v0.2.0（独立包名 cn.orbit.pilimr）",
+  "apkName": "Pili-MR-0.2.0-91b38415.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/pili-mr-releases/releases/download/v0.2.0/Pili-MR-0.2.0-91b38415.apk",
+  "sha256": "91b38415c245c836f238acfc5dc0efd0ad6679bb117ad132defb6274a7f4a2e4",
+  "sizeBytes": 41130243
+}
