@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 6,
-  "versionName": "0.2.4",
-  "tag": "v0.2.4",
+  "versionCode": 7,
+  "versionName": "0.2.5",
+  "tag": "v0.2.5",
   "publishedAt": "2026-12-17",
-  "changelog": "画外细进度条，影院和沉浸可直接切换。新增选集、评论与回复浏览、按时间跟随的弹幕列表和相关推荐。下载可在侧窗选画质和体积，离线片库补充封面、帧率和编码。",
-  "apkName": "VisionX-0.2.4-f34f140b.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.2.4/VisionX-0.2.4-f34f140b.apk",
-  "sha256": "f34f140bee4dd130b16b6ebb0ad232cd865c867ae71357c38565ca10637c4cce",
-  "sizeBytes": 43638169
+  "changelog": "首装内置一套 8K 星夜湖畔，另有九套按需下载。「我的 → 背景库」支持共享目录与自选全景。沉浸和影院分别记住背景，暖光影厅可切到露天银幕，保留三个座位。大屏六列片库，新增番剧、影视、追番、连播和直播。轻捏画面显示左上返回与单行控制条，上箭头展开互动和缓存。支持两侧面板、章节与拖动预览、弹幕样式、评论和回复。右侧竖拖调媒体音量，更多操作可打开系统声音设置。",
+  "apkName": "VisionX-0.2.5-56421b9e.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.2.5/VisionX-0.2.5-56421b9e.apk",
+  "sha256": "56421b9ed5b40b8cc3c7e8df7189b4de4ae97950d32c55f2e8054f52fc11a94f",
+  "sizeBytes": 80535074
 }

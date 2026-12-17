@@ -2,26 +2,33 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库仅用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.2.4
+## VisionX 0.2.5
 
-**[下载 APK（43.6 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.2.4/VisionX-0.2.4-f34f140b.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.2.4)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（80.5 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.2.5/VisionX-0.2.5-56421b9e.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.2.5)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-适用于 PICO Space Pro，沿用 0.2.3 内测签名。已安装 0.2.3 的用户可在 VisionX「我的 → 检查更新」下载，按系统提示确认安装，无需卸载。
+适用于 PICO Space Pro。已安装 0.2.3 或 0.2.4 的用户可在 VisionX「我的 → 检查更新」下载，同签名覆盖安装，按系统提示确认。首装可离线使用一套 8K 全景「星夜湖畔」。其余九套按需下载。
 
-- 把进度条移到视频下方，缩细轨道并保留宽大的注视热区。影院和沉浸可直接切换，修复模式选项被遮挡的问题。
-- 窗口和沉浸模式新增侧窗，可选集、看热门和最新评论、浏览楼内回复、切换相关推荐。评论区暂时只读。
-- 新增随播放进度滚动的弹幕列表，手动翻看时暂停跟随，点一条可跳到对应时刻。输入弹幕时临时暂停，完成后恢复原播放状态。
-- 边看边选缓存画质、编码和大小。离线片库可查看缩略图、时长、帧率、编码和实际体积。后台保存位置仍为 `Movies/VisionX/`。
+- 大屏片库一行六张视频卡片。新增番剧、影视、追番和直播，支持分类搜索、选集和自动连播。播放权限和可用清晰度以平台返回为准。
+- 捏一下画面，左上返回片库，下方一排播放控制。左端箭头打开相关视频，上箭头展开评论、互动与缓存。两侧面板向内倾斜 10°，一次只开一个。
+- 拖动时预览时间，片源提供数据时显示缩略图和章节名。弹幕可调字号、密度、透明度、速度、范围、类型与屏蔽词。登录后可发表评论和回复，直播聊天可阅读近期消息。
+- 沉浸模式点「环境」换景。影院默认暖光影厅，点「上箭头 → 环境」可切换露天银幕。两种模式分别记住选择。影院可选前、中、后排，「退出影院」回到窗口继续播放。
+- 画面右侧竖拖调媒体音量。部分系统会分开管理应用音量和总音量，点上箭头再选扬声器，可调出系统声音设置。
+
+## 背景库
+
+在「我的 → 背景库」浏览预览。轻点带下载图标的图片即可下载并设为沉浸背景，卡片显示预计流量。可选的九套 8K 原图来自 [Poly Haven](https://polyhaven.com/license)，下载所有九张约需 348 MB。
+
+背景保存在头显的 `Pictures/SpatialEnvironments/`。可以放入自己的 2:1 等距柱状全景图，支持 JPEG、PNG 和 WebP，宽 2048 至 16384 像素，每张最多 128 MiB。首次读取自己放入的图片，请点「授权目录」，只选择这个文件夹。支持该目录的其他应用也能在各自获授权后读取同一份素材。替换图片之后点「刷新」。
 
 ## 首次安装或从 0.2.2 升级
 
 1. 用 PICO 浏览器下载上方 APK。
-2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.2.4-f34f140b.apk`。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.2.5-56421b9e.apk`。
 3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.2.4`，versionCode `6` |
-| 大小 | 43,638,169 字节 |
-| SHA-256 | `f34f140bee4dd130b16b6ebb0ad232cd865c867ae71357c38565ca10637c4cce` |
+| 版本 | `0.2.5`，versionCode `7` |
+| 大小 | 80,535,074 字节 |
+| SHA-256 | `56421b9ed5b40b8cc3c7e8df7189b4de4ae97950d32c55f2e8054f52fc11a94f` |
