@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 8,
-  "versionName": "0.2.6",
-  "tag": "v0.2.6",
+  "versionCode": 9,
+  "versionName": "0.2.7",
+  "tag": "v0.2.7",
   "publishedAt": "2026-12-17",
-  "changelog": "修复短视频尚未起播就记为看完、部分短片无法续播的问题。有未发送的主评论或回复时会暂停自动连播。倒退后按新进度同步，网络短暂中断时有限重试，切换账号后停止旧任务。音频或视频线路异常时可分别切换到片源提供的备用地址。保留一套内置 8K 全景和九套可选背景。",
-  "apkName": "VisionX-0.2.6-5e783078.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.2.6/VisionX-0.2.6-5e783078.apk",
-  "sha256": "5e783078f2e3265e4ae1c0e4a5a79f5aa4f355dd14dce223f619fd2f81b3e38e",
-  "sizeBytes": 80551458
+  "changelog": "长视频弹幕按六分钟分段加载，画面和侧翼列表同步。登录后打开番剧或影视可按整季云端进度续播。平台提供区间时，可手动或自动跳过片头片尾，五秒内可撤销。",
+  "apkName": "VisionX-0.2.7-43701559.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.2.7/VisionX-0.2.7-43701559.apk",
+  "sha256": "43701559b30a8627e65492832c21736e22d749d12e8e67c3ae94d2f27354959e",
+  "sizeBytes": 81753848
 }

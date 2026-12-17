@@ -2,18 +2,17 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.2.6
+## VisionX 0.2.7
 
-**[下载 APK（80.6 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.2.6/VisionX-0.2.6-5e783078.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.2.6)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（81.8 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.2.7/VisionX-0.2.7-43701559.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.2.7)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-使用 0.2.3、0.2.4 或 0.2.5 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
+使用 0.2.3 至 0.2.6 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
 
-### 这次修复了什么
+### 这次更新了什么
 
-- **短视频续播**　修复有些短片从头开始、还没播放就被记为已看完的问题。已知时长不足一分钟的片段按时长缩短首尾限制。
-- **评论草稿**　主评论或任一回复还有文字未发送时，自动连播会停在当前集。主动换片或关闭播放器仍会结束本次编辑。
-- **观看进度**　支持云历史的片源按最新操作同步，回拖不会被等待重试的旧位置覆盖。短暂断网时会在同一登录会话内有限重试。
-- **分轨播放**　片源提供备用线路时，音频或视频可以分别切换地址，保留读取位置。
+- **长视频弹幕**　优先加载正在播放的六分钟，再补齐相邻段。画面和侧翼列表共用弹幕，接口失败时回退到抽样弹幕。
+- **番剧和影视续播**　登录后打开一季，优先定位上次看到的分集，再恢复时间。刚刚调整的本机进度和手动选集优先。番剧进度仍只写入本机。
+- **跳过片头片尾**　平台提供区间时，画面右上角会出现跳过按钮。「选集」中可开启自动跳过，默认关闭。跳过后五秒内可撤销，手动拖回可以重看。片尾后有彩蛋时会继续播放。
 
 ## 播放与空间体验
 
@@ -32,12 +31,12 @@ VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分�
 ## 首次安装或从 0.2.2 升级
 
 1. 用 PICO 浏览器下载上方 APK。
-2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.2.6-5e783078.apk`。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.2.7-43701559.apk`。
 3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.2.6`，versionCode `8` |
-| 大小 | 80,551,458 字节 |
-| SHA-256 | `5e783078f2e3265e4ae1c0e4a5a79f5aa4f355dd14dce223f619fd2f81b3e38e` |
+| 版本 | `0.2.7`，versionCode `9` |
+| 大小 | 81,753,848 字节 |
+| SHA-256 | `43701559b30a8627e65492832c21736e22d749d12e8e67c3ae94d2f27354959e` |
