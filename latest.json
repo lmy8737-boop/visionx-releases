@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 18,
-  "versionName": "0.3.7",
-  "tag": "v0.3.7",
+  "versionCode": 19,
+  "versionName": "0.3.8",
+  "tag": "v0.3.8",
   "publishedAt": "2026-12-17",
-  "changelog": "新增可选的 CC 与平台 AI 字幕，支持从 VisionX Browser 打开 B 站视频、剧集和直播。睡眠定时新增关闭选项，清空搜索历史前可确认或取消。",
-  "apkName": "VisionX-0.3.7-a966336f.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.7/VisionX-0.3.7-a966336f.apk",
-  "sha256": "a966336f853ad250101760f8aa3a64eede8a22f1a9b98977f52130053314bda0",
-  "sizeBytes": 91124230
+  "changelog": "字幕大小随银幕比例调整，提供小、中、大三档。点播按来源记住倍速，合集支持跨分区选集。「动态」新增只读关注列表和 UP 主投稿，搜索提示随输入更新。",
+  "apkName": "VisionX-0.3.8-b893bcd5.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.8/VisionX-0.3.8-b893bcd5.apk",
+  "sha256": "b893bcd516ee11ddb898e6f5c1ff3e133f62763ec68e3f8feb3b9c4cfe48a160",
+  "sizeBytes": 89891734
 }

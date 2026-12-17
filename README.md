@@ -2,18 +2,18 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.3.7
+## VisionX 0.3.8
 
-**[下载 APK（91.1 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.7/VisionX-0.3.7-a966336f.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.3.7)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（89.9 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.8/VisionX-0.3.8-b893bcd5.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.3.8)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-使用 0.2.3 至 0.3.6 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
+使用 0.2.3 至 0.3.7 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
 
 ### 这次更新了什么
 
-- **字幕**　在「播放设置 → 观影」选择 CC 或平台已提供的 AI 字幕，默认关闭。切换画质保留选择，换到另一集或分 P 时重新选择。未提供字幕的片源会隐藏入口。
-- **浏览器接力**　在支持接力的 VisionX Browser 打开 B 站视频页，点「在 VisionX 中打开」，可交给原生播放器继续观看。也支持指定剧集和直播。此次更新只包含 VisionX 主应用。
-- **睡眠定时**　最左边的「关」显示当前关闭状态，点一下即可取消已设的定时。
-- **隐私**　清空本机搜索历史前可以确认或取消。
+- **字幕大小**　字幕随银幕比例调整，可在小、中、大三档之间切换。
+- **倍速与选集**　点播按来源记住倍速，合集支持跨分区选集。
+- **动态**　新增只读的关注列表，可浏览 UP 主投稿。
+- **搜索提示**　联想随输入实时更新。
 
 ### 登录提示
 
@@ -37,12 +37,12 @@ VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分�
 ## 首次安装或从 0.2.2 升级
 
 1. 用 PICO 浏览器下载上方 APK。
-2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.3.7-a966336f.apk`。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.3.8-b893bcd5.apk`。
 3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.3.7`，versionCode `18` |
-| 大小 | 91,124,230 字节 |
-| SHA-256 | `a966336f853ad250101760f8aa3a64eede8a22f1a9b98977f52130053314bda0` |
+| 版本 | `0.3.8`，versionCode `19` |
+| 大小 | 89,891,734 字节 |
+| SHA-256 | `b893bcd516ee11ddb898e6f5c1ff3e133f62763ec68e3f8feb3b9c4cfe48a160` |
