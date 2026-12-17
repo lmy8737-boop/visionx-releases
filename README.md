@@ -2,25 +2,26 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库仅用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.2.3
+## VisionX 0.2.4
 
-**[下载 APK（42.1 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.2.3/VisionX-0.2.3-f63ec5a9.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.2.3)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（43.6 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.2.4/VisionX-0.2.4-f34f140b.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.2.4)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-- 影院支持前排、中排、后排。进度、暂停和退出影院都在同一层。
-- 轻捏画面呼出控制条，横拖调整进度，左侧竖拖调画面明暗，右侧竖拖调播放器音量。
-- 对支持缓存的视频，可选画质和体积上限。后台下载完成后，MP4 保存在 `Movies/VisionX/`，支持离线续播。
-- 本版开始从 GitHub 检查更新。可选在非计费 Wi-Fi 下自动下载，安装前由用户确认。
+适用于 PICO Space Pro，沿用 0.2.3 内测签名。已安装 0.2.3 的用户可在 VisionX「我的 → 检查更新」下载，按系统提示确认安装，无需卸载。
 
-## 在头显上安装
+- 把进度条移到视频下方，缩细轨道并保留宽大的注视热区。影院和沉浸可直接切换，修复模式选项被遮挡的问题。
+- 窗口和沉浸模式新增侧窗，可选集、看热门和最新评论、浏览楼内回复、切换相关推荐。评论区暂时只读。
+- 新增随播放进度滚动的弹幕列表，手动翻看时暂停跟随，点一条可跳到对应时刻。输入弹幕时临时暂停，完成后恢复原播放状态。
+- 边看边选缓存画质、编码和大小。离线片库可查看缩略图、时长、帧率、编码和实际体积。后台保存位置仍为 `Movies/VisionX/`。
 
-1. 用 PICO 浏览器打开本页，下载上方 APK。
-2. 退出正在播放的 VisionX，打开系统「文件管理」中的「下载」或「安装包」，选择 `VisionX-0.2.3-f63ec5a9.apk`。
-3. 按系统提示确认安装。与 0.2.2 使用相同内测签名，可直接覆盖升级。旧客户端首次切换到 GitHub 更新可用上方安装包。
-4. 后续可在 VisionX「我的」页检查更新。首次安装应用内更新时，按 PICO 提示允许 VisionX 安装应用。
+## 首次安装或从 0.2.2 升级
+
+1. 用 PICO 浏览器下载上方 APK。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.2.4-f34f140b.apk`。
+3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.2.3`，versionCode `5` |
-| 大小 | 42,148,682 字节 |
-| SHA-256 | `f63ec5a9dc2092a603cda176acb9bc116a33ff0105aee75d9f312f4e30d27522` |
+| 版本 | `0.2.4`，versionCode `6` |
+| 大小 | 43,638,169 字节 |
+| SHA-256 | `f34f140bee4dd130b16b6ebb0ad232cd865c867ae71357c38565ca10637c4cce` |
