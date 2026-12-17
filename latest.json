@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 11,
-  "versionName": "0.3.0",
-  "tag": "v0.3.0",
+  "versionCode": 12,
+  "versionName": "0.3.1",
+  "tag": "v0.3.1",
   "publishedAt": "2026-12-17",
-  "changelog": "普通视频和本地 MP4 可在播放设置开启实验性 2D 转 3D。默认关闭，首次使用下载 66.3 MB 深度模型，支持三档强度、左右眼互换和性能不足时恢复 2D。改善直播重连后的消息补读和弹幕回显。",
-  "apkName": "VisionX-0.3.0-42b59f1f.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.0/VisionX-0.3.0-42b59f1f.apk",
-  "sha256": "42b59f1fc0b3354ec2fa44a884fa5db4f46dd1bbf762ac313aec557d5eadaac7",
-  "sizeBytes": 88036873
+  "changelog": "原生点播新增 VR180、360°、鱼眼 190° 与 200°，支持左右或上下立体、眼序互换和画面大小调节。普通视频可在播放设置选择躺姿巨幕，坐好或躺好后点「重新居中」。支持 HLS 点播拖动与续播。2D 转 3D 自动恢复后可查看上次原因和耗时。",
+  "apkName": "VisionX-0.3.1-c4b1fcab.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.1/VisionX-0.3.1-c4b1fcab.apk",
+  "sha256": "c4b1fcabf3ef12065cc89c962abd59f326db14905e309f74bef3c8edce63eea4",
+  "sizeBytes": 88151620
 }
