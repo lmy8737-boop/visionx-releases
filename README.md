@@ -2,17 +2,17 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.2.8
+## VisionX 0.3.0
 
-**[下载 APK（82.0 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.2.8/VisionX-0.2.8-b50736e0.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.2.8)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（88.0 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.0/VisionX-0.3.0-42b59f1f.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.3.0)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-使用 0.2.3 至 0.2.7 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
+使用 0.2.3 至 0.2.8 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
 
 ### 这次更新了什么
 
-- **直播聊天**　打开聊天就能看到实时消息。断线时保留已有消息并自动重连，关闭聊天或切到后台即断开。
-- **番剧进度**　登录后，头显上观看的集数和进度会同步到 B 站，方便换设备续播。
-- **弹幕**　修复重新加载后自己发送的弹幕偶尔出现两次的问题。
+- **2D 转 3D（实验）**　普通视频和本地 MP4 播放时展开上箭头，进入「播放设置」。默认关闭，首次开启下载 66.3 MB 深度模型。视频画面只在本机处理。
+- **立体调节**　窗口、沉浸和影院均可选三档强度和左右眼互换，性能不足时自动恢复 2D。请从轻柔开始，出现重影、眩晕或眼疲劳时及时关闭。
+- **弹幕与直播**　改善聊天重连后的消息补读，减少网络回执延迟造成的弹幕回显遗漏。
 
 ## 播放与空间体验
 
@@ -31,12 +31,12 @@ VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分�
 ## 首次安装或从 0.2.2 升级
 
 1. 用 PICO 浏览器下载上方 APK。
-2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.2.8-b50736e0.apk`。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.3.0-42b59f1f.apk`。
 3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.2.8`，versionCode `10` |
-| 大小 | 81,998,660 字节 |
-| SHA-256 | `b50736e04d2ac42d5530e0d125874370acf128ca66d44110bdb8080d200684a8` |
+| 版本 | `0.3.0`，versionCode `11` |
+| 大小 | 88,036,873 字节 |
+| SHA-256 | `42b59f1fc0b3354ec2fa44a884fa5db4f46dd1bbf762ac313aec557d5eadaac7` |

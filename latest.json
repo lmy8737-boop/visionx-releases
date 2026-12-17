@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 10,
-  "versionName": "0.2.8",
-  "tag": "v0.2.8",
+  "versionCode": 11,
+  "versionName": "0.3.0",
+  "tag": "v0.3.0",
   "publishedAt": "2026-12-17",
-  "changelog": "直播聊天支持实时消息和自动重连，断线时标明历史消息。登录后，番剧观看进度可同步到 B 站。修复重新加载后自己发送的弹幕偶尔重复的问题。",
-  "apkName": "VisionX-0.2.8-b50736e0.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.2.8/VisionX-0.2.8-b50736e0.apk",
-  "sha256": "b50736e04d2ac42d5530e0d125874370acf128ca66d44110bdb8080d200684a8",
-  "sizeBytes": 81998660
+  "changelog": "普通视频和本地 MP4 可在播放设置开启实验性 2D 转 3D。默认关闭，首次使用下载 66.3 MB 深度模型，支持三档强度、左右眼互换和性能不足时恢复 2D。改善直播重连后的消息补读和弹幕回显。",
+  "apkName": "VisionX-0.3.0-42b59f1f.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.0/VisionX-0.3.0-42b59f1f.apk",
+  "sha256": "42b59f1fc0b3354ec2fa44a884fa5db4f46dd1bbf762ac313aec557d5eadaac7",
+  "sizeBytes": 88036873
 }
