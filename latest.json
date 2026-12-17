@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 14,
-  "versionName": "0.3.3",
-  "tag": "v0.3.3",
+  "versionCode": 15,
+  "versionName": "0.3.4",
+  "tag": "v0.3.4",
   "publishedAt": "2026-12-17",
-  "changelog": "网页影院首页换成站点图标，最近访问和书签也能按图标辨认。实验功能页改用整行可点的开关，说明文字更大。网页影院和夸克网盘默认关闭，原有选择会保留。本版可直接覆盖升级，无需卸载。",
-  "apkName": "VisionX-0.3.3-667a8959.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.3/VisionX-0.3.3-667a8959.apk",
-  "sha256": "667a8959d8d0a1a7d71552f5c3b52dbe22e6cb9457c093f252d856318ddede0c",
-  "sizeBytes": 89112221
+  "changelog": "实验功能、已信任设备、背景库、网盘、评论和播放器统一使用圆形返回箭头。网页影院也使用同款后退按钮。本版可从 0.3.3 直接覆盖安装。",
+  "apkName": "VisionX-0.3.4-1436c807.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.4/VisionX-0.3.4-1436c807.apk",
+  "sha256": "1436c80742abcc7ede72a16b22734fcdf2c65d7af72b7386e7c14d9320ff22c3",
+  "sizeBytes": 89198646
 }
