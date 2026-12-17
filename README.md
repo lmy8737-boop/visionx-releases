@@ -2,17 +2,20 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.3.2
+## VisionX 0.3.3
 
-**[下载 APK（90.5 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.2/VisionX-0.3.2-bb7b0a78.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.3.2)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（89.1 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.3/VisionX-0.3.3-667a8959.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.3.3)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-使用 0.2.3 至 0.3.1 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
+使用 0.2.3 至 0.3.2 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
 
 ### 这次更新了什么
 
-- **网页影院与夸克网盘**　在「我的 → 实验功能」分别开启，默认均关闭。网页使用站点自带的登录与播放授权。夸克支持只读浏览、原画、可用转码和系统播放器。
+- **网页影院**　首页使用五个站点的本地图标，最近访问与书签显示对应图标。未知站点用域名首字母标识。
+- **实验功能**　从「我的 → 实验功能」进入，点整行即可开关网页影院或夸克网盘。开启时开关为冰蓝色。默认均关闭，升级保留已有选择。
+
+### 登录提示
+
 - **电脑接力**　进入 B 站或夸克扫码页，或打开可识别的腾讯登录框。在同一可信 Wi-Fi 内用私人电脑访问 `http://visionx.local:8080`，按头显提示配对，再用手机扫码。接力使用明文 HTTP。默认勾选「信任这台电脑」，可取消或在「我的 → 已信任设备」撤销。腾讯识别不到时请直接在站点登录。
-- **播放体验**　统一图文底栏，调整播放设置字号和三列布局。鱼眼旁可还原格式，躺姿居中与回窗口更容易识别，收藏夹使用白底深字。
 
 ## 播放与空间体验
 
@@ -32,12 +35,12 @@ VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分�
 ## 首次安装或从 0.2.2 升级
 
 1. 用 PICO 浏览器下载上方 APK。
-2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.3.2-bb7b0a78.apk`。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.3.3-667a8959.apk`。
 3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.3.2`，versionCode `13` |
-| 大小 | 90,490,759 字节 |
-| SHA-256 | `bb7b0a78b31e5e12ff340d1f03778d9d6eed2fd6d438b19d56d6a3eb55ed9de7` |
+| 版本 | `0.3.3`，versionCode `14` |
+| 大小 | 89,112,221 字节 |
+| SHA-256 | `667a8959d8d0a1a7d71552f5c3b52dbe22e6cb9457c093f252d856318ddede0c` |

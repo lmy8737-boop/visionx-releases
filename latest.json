@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 13,
-  "versionName": "0.3.2",
-  "tag": "v0.3.2",
+  "versionCode": 14,
+  "versionName": "0.3.3",
+  "tag": "v0.3.3",
   "publishedAt": "2026-12-17",
-  "changelog": "在「我的 → 实验功能」按需开启网页影院和夸克网盘，默认均关闭。B 站、夸克和可识别的腾讯扫码框支持电脑接力，配对页默认信任此电脑，可取消或撤销。接力使用明文 HTTP，请只在可信 Wi-Fi 和私人电脑使用。统一窗口、沉浸和躺姿底栏，放大播放设置文字，修正画面格式图标与收藏夹选中态。",
-  "apkName": "VisionX-0.3.2-bb7b0a78.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.2/VisionX-0.3.2-bb7b0a78.apk",
-  "sha256": "bb7b0a78b31e5e12ff340d1f03778d9d6eed2fd6d438b19d56d6a3eb55ed9de7",
-  "sizeBytes": 90490759
+  "changelog": "网页影院首页换成站点图标，最近访问和书签也能按图标辨认。实验功能页改用整行可点的开关，说明文字更大。网页影院和夸克网盘默认关闭，原有选择会保留。本版可直接覆盖升级，无需卸载。",
+  "apkName": "VisionX-0.3.3-667a8959.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.3/VisionX-0.3.3-667a8959.apk",
+  "sha256": "667a8959d8d0a1a7d71552f5c3b52dbe22e6cb9457c093f252d856318ddede0c",
+  "sizeBytes": 89112221
 }
