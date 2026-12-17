@@ -2,18 +2,18 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.3.6
+## VisionX 0.3.7
 
-**[下载 APK（89.8 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.6/VisionX-0.3.6-7a5b9bc8.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.3.6)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（91.1 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.7/VisionX-0.3.7-a966336f.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.3.7)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-使用 0.2.3 至 0.3.5 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
+使用 0.2.3 至 0.3.6 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
 
 ### 这次更新了什么
 
-- **稍后再看**　在「历史」页打开手机上已加入的片单。只读浏览，播放后不会主动移除条目。
-- **搜索与隐私**　本机保留最近 12 个搜索词。输入停顿后向 B 站获取联想，不附带登录信息。两项默认开启，可在「我的 → 隐私」分别关闭。关闭历史或换号会清空记录。
-- **默认画质**　在「播放设置 → 观影」选择 1080p 或最高可用。默认 1080p。使用最高可用时，连续卡顿且有更低档位会自动降一档并提示。手动选档仅影响当前分集。
-- **连播倒计时**　片尾的冰蓝细环显示剩余时间，轻点即可取消连播。
+- **字幕**　在「播放设置 → 观影」选择 CC 或平台已提供的 AI 字幕，默认关闭。切换画质保留选择，换到另一集或分 P 时重新选择。未提供字幕的片源会隐藏入口。
+- **浏览器接力**　在支持接力的 VisionX Browser 打开 B 站视频页，点「在 VisionX 中打开」，可交给原生播放器继续观看。也支持指定剧集和直播。此次更新只包含 VisionX 主应用。
+- **睡眠定时**　最左边的「关」显示当前关闭状态，点一下即可取消已设的定时。
+- **隐私**　清空本机搜索历史前可以确认或取消。
 
 ### 登录提示
 
@@ -37,12 +37,12 @@ VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分�
 ## 首次安装或从 0.2.2 升级
 
 1. 用 PICO 浏览器下载上方 APK。
-2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.3.6-7a5b9bc8.apk`。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.3.7-a966336f.apk`。
 3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.3.6`，versionCode `17` |
-| 大小 | 89,810,903 字节 |
-| SHA-256 | `7a5b9bc8ac18b04804a1902c7599c6066710b5caab7affd385f0c873cba3b019` |
+| 版本 | `0.3.7`，versionCode `18` |
+| 大小 | 91,124,230 字节 |
+| SHA-256 | `a966336f853ad250101760f8aa3a64eede8a22f1a9b98977f52130053314bda0` |

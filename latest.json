@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 17,
-  "versionName": "0.3.6",
-  "tag": "v0.3.6",
+  "versionCode": 18,
+  "versionName": "0.3.7",
+  "tag": "v0.3.7",
   "publishedAt": "2026-12-17",
-  "changelog": "历史页新增只读「稍后再看」。搜索支持本机历史和输入联想，可在「我的 → 隐私」关闭或清空。播放设置可选 1080p 或最高可用，最高画质连续卡顿时自动降低一档。连播倒计时改用冰蓝细环。",
-  "apkName": "VisionX-0.3.6-7a5b9bc8.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.6/VisionX-0.3.6-7a5b9bc8.apk",
-  "sha256": "7a5b9bc8ac18b04804a1902c7599c6066710b5caab7affd385f0c873cba3b019",
-  "sizeBytes": 89810903
+  "changelog": "新增可选的 CC 与平台 AI 字幕，支持从 VisionX Browser 打开 B 站视频、剧集和直播。睡眠定时新增关闭选项，清空搜索历史前可确认或取消。",
+  "apkName": "VisionX-0.3.7-a966336f.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.7/VisionX-0.3.7-a966336f.apk",
+  "sha256": "a966336f853ad250101760f8aa3a64eede8a22f1a9b98977f52130053314bda0",
+  "sizeBytes": 91124230
 }
