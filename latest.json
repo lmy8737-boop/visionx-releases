@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 15,
-  "versionName": "0.3.4",
-  "tag": "v0.3.4",
+  "versionCode": 16,
+  "versionName": "0.3.5",
+  "tag": "v0.3.5",
   "publishedAt": "2026-12-17",
-  "changelog": "实验功能、已信任设备、背景库、网盘、评论和播放器统一使用圆形返回箭头。网页影院也使用同款后退按钮。本版可从 0.3.3 直接覆盖安装。",
-  "apkName": "VisionX-0.3.4-1436c807.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.4/VisionX-0.3.4-1436c807.apk",
-  "sha256": "1436c80742abcc7ede72a16b22734fcdf2c65d7af72b7386e7c14d9320ff22c3",
-  "sizeBytes": 89198646
+  "changelog": "播放设置新增睡眠定时、夜间声音和环境亮度。定时结束前 30 秒画面和声音逐渐淡出，捏合可取消。自动连播支持番剧、合集和分 P，切换前有 5 秒可以取消。选择「本集结束」会优先暂停并保存进度。",
+  "apkName": "VisionX-0.3.5-835d242a.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.5/VisionX-0.3.5-835d242a.apk",
+  "sha256": "835d242a5f0508625924d288cb10df15ce6ce7a9e3cc5e37f9d0ff179fe98565",
+  "sizeBytes": 90419868
 }
