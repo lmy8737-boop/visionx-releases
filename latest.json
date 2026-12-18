@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 21,
-  "versionName": "0.4.0",
-  "tag": "v0.4.0",
+  "versionCode": 22,
+  "versionName": "0.4.1",
+  "tag": "v0.4.1",
   "publishedAt": "2026-12-17",
-  "changelog": "收藏页支持分组浏览自己创建和订阅的视频收藏夹，切换目录后从头显示。统一字幕和网页画质菜单，优化卡片注视反馈与文字间距。",
-  "apkName": "VisionX-0.4.0-b3bed035.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.0/VisionX-0.4.0-b3bed035.apk",
-  "sha256": "b3bed0354cb90d896fcf652f6c3c7fa20b6289625dd3a7609ce5e2d2b5ee4883",
-  "sizeBytes": 90482673
+  "changelog": "弹幕样式新增可关闭的智能屏蔽，画面和列表统一按平台权重过滤。保留本人弹幕，过滤设置只存在本机。优化侧翼文字层级。",
+  "apkName": "VisionX-0.4.1-4a92ee71.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.1/VisionX-0.4.1-4a92ee71.apk",
+  "sha256": "4a92ee7106880ff5a9cad8a857e8d87473f620c256fb07692eafc6b6280dddd2",
+  "sizeBytes": 91001673
 }
