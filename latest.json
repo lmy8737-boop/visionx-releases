@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 20,
-  "versionName": "0.3.9",
-  "tag": "v0.3.9",
+  "versionCode": 21,
+  "versionName": "0.4.0",
+  "tag": "v0.4.0",
   "publishedAt": "2026-12-17",
-  "changelog": "双语字幕按播放时间同步显示；画面和侧翼共用弹幕屏蔽词；追剧日历可查看已追作品的更新与排期。",
-  "apkName": "VisionX-0.3.9-7f7399d5.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.3.9/VisionX-0.3.9-7f7399d5.apk",
-  "sha256": "7f7399d5aaa5e9a2fd9e9c27be167ecf980d18f7f81097e6e780904e6edbf8a2",
-  "sizeBytes": 90965170
+  "changelog": "收藏页支持分组浏览自己创建和订阅的视频收藏夹，切换目录后从头显示。统一字幕和网页画质菜单，优化卡片注视反馈与文字间距。",
+  "apkName": "VisionX-0.4.0-b3bed035.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.0/VisionX-0.4.0-b3bed035.apk",
+  "sha256": "b3bed0354cb90d896fcf652f6c3c7fa20b6289625dd3a7609ce5e2d2b5ee4883",
+  "sizeBytes": 90482673
 }
