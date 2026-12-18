@@ -2,16 +2,16 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.4.2
+## VisionX 0.4.3
 
-**[下载 APK（91.6 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.2/VisionX-0.4.2-9440844c.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.2)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（91.1 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.3/VisionX-0.4.3-9e1bf0b4.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.3)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-使用 0.2.3 至 0.4.1 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
+使用 0.2.3 至 0.4.2 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
 
 ### 这次更新了什么
 
-- **UP 主搜索**　搜索新增「UP 主」分类，可浏览公开投稿，返回时保留浏览位置。
-- **弹幕样式**　换用白色滑块圆钮和多选胶囊。
+- **稍后再看筛选**　在「历史 → 稍后再看」按时长筛选，可搭配「本机续看」查找没看完的视频，保留原有顺序。
+- **刷新图标**　历史和收藏页统一使用同一个刷新图标。
 
 ### 登录提示
 
@@ -35,12 +35,12 @@ VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分�
 ## 首次安装或从 0.2.2 升级
 
 1. 用 PICO 浏览器下载上方 APK。
-2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.2-9440844c.apk`。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.3-9e1bf0b4.apk`。
 3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.4.2`，versionCode `23` |
-| 大小 | 91,572,369 字节 |
-| SHA-256 | `9440844cfbe72706121541598377b2899433e74492482924547c829f11efaf09` |
+| 版本 | `0.4.3`，versionCode `24` |
+| 大小 | 91,054,025 字节 |
+| SHA-256 | `9e1bf0b4cb33a44da6c38fd6535fe6f58f3a3a049cca97e000cbbe49665084da` |

@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 23,
-  "versionName": "0.4.2",
-  "tag": "v0.4.2",
+  "versionCode": 24,
+  "versionName": "0.4.3",
+  "tag": "v0.4.3",
   "publishedAt": "2026-12-17",
-  "changelog": "搜索新增「UP 主」分类，可浏览公开投稿，返回时保留浏览位置。弹幕样式换用白色滑块圆钮和多选胶囊。",
-  "apkName": "VisionX-0.4.2-9440844c.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.2/VisionX-0.4.2-9440844c.apk",
-  "sha256": "9440844cfbe72706121541598377b2899433e74492482924547c829f11efaf09",
-  "sizeBytes": 91572369
+  "changelog": "「历史 → 稍后再看」新增时长筛选，可搭配「本机续看」查找没看完的视频。筛选保留原有顺序。统一历史和收藏页的刷新图标。",
+  "apkName": "VisionX-0.4.3-9e1bf0b4.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.3/VisionX-0.4.3-9e1bf0b4.apk",
+  "sha256": "9e1bf0b4cb33a44da6c38fd6535fe6f58f3a3a049cca97e000cbbe49665084da",
+  "sizeBytes": 91054025
 }
