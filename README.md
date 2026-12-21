@@ -2,17 +2,17 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.4.4
+## VisionX 0.4.5
 
-**[下载 APK（90.8 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.4/VisionX-0.4.4-73aeed37.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.4)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（90.9 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.5/VisionX-0.4.5-4237c771.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.5)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-使用 0.2.3 至 0.4.3 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
+使用 0.2.3 至 0.4.4 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
 
 ### 这次更新了什么
 
-- **观影模式**　底栏固定为「影院」「沉浸」两个按钮，进入后所点的按钮原位变为「窗口」，位置不再跳动。
-- **观影环境**　影院和沉浸中新增「环境」按钮，可直接切换和下载背景，两种模式分别记住选择。背景存放在头显公共目录，家族应用共用。
-- **细节**　侧翼面板的关闭按钮统一为透明样式，暖光影厅换用实拍缩略图。
+- **VR 适配**　按片源标注、文件名和首帧画面自动识别 180°、360°、鱼眼及左右、上下格式，识别后直接进入 VR。
+- **手动入口**　「播放设置 → VR 与躺姿」新增「VR 观看」，自动识别失败时可手动进入；普通视频不会受影响。
+- **VR 底栏**　提供格式、左右互换、回正和平面观看，低头即可唤出。手动选择的格式按影片记住。
 
 ### 登录提示
 
@@ -36,12 +36,12 @@ VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分�
 ## 首次安装或从 0.2.2 升级
 
 1. 用 PICO 浏览器下载上方 APK。
-2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.4-73aeed37.apk`。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.5-4237c771.apk`。
 3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.4.4`，versionCode `25` |
-| 大小 | 90,770,039 字节 |
-| SHA-256 | `73aeed37fbcbf3ff19cc1a0d5b846aa1557f93cc3a9939244b6d39274d05495c` |
+| 版本 | `0.4.5`，versionCode `26` |
+| 大小 | 90,872,599 字节 |
+| SHA-256 | `4237c771033d5cd31ee84a8c7594f99772476d9a34ad76ff44bd76155985d9e8` |
