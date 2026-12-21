@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 26,
-  "versionName": "0.4.5",
-  "tag": "v0.4.5",
+  "versionCode": 27,
+  "versionName": "0.4.6",
+  "tag": "v0.4.6",
   "publishedAt": "2026-12-21",
-  "changelog": "新增 VR 视频适配：按片源标注、文件名和首帧画面自动识别 180°、360°、鱼眼及左右、上下格式并进入 VR。播放设置新增「VR 观看」手动入口。VR 底栏提供格式、左右互换、回正和平面观看，手动选择的格式按影片记住。",
-  "apkName": "VisionX-0.4.5-4237c771.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.5/VisionX-0.4.5-4237c771.apk",
-  "sha256": "4237c771033d5cd31ee84a8c7594f99772476d9a34ad76ff44bd76155985d9e8",
-  "sizeBytes": 90872599
+  "changelog": "播放器改为独立窗口，关闭视频后片库保留。影院底栏精简为单行并加长进度条，前中后排收进「座位」。修复沉浸环境偏暗，新增「明暗」自动、白天、夜晚三档，切换先显示预览再换 8K。背景与视频缓存支持同时下载 5 个。",
+  "apkName": "VisionX-0.4.6-701bc39e.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.6/VisionX-0.4.6-701bc39e.apk",
+  "sha256": "701bc39e2c30083b38dc680d82bd6c0c68891a8dd436710f691165cdd4fa4db4",
+  "sizeBytes": 89610223
 }
