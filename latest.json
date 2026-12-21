@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 24,
-  "versionName": "0.4.3",
-  "tag": "v0.4.3",
-  "publishedAt": "2026-12-17",
-  "changelog": "「历史 → 稍后再看」新增时长筛选，可搭配「本机续看」查找没看完的视频。筛选保留原有顺序。统一历史和收藏页的刷新图标。",
-  "apkName": "VisionX-0.4.3-9e1bf0b4.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.3/VisionX-0.4.3-9e1bf0b4.apk",
-  "sha256": "9e1bf0b4cb33a44da6c38fd6535fe6f58f3a3a049cca97e000cbbe49665084da",
-  "sizeBytes": 91054025
+  "versionCode": 25,
+  "versionName": "0.4.4",
+  "tag": "v0.4.4",
+  "publishedAt": "2026-12-21",
+  "changelog": "观影模式按钮固定为「影院」「沉浸」两个，进入后原位变为「窗口」。影院和沉浸新增「环境」按钮，可直接切换和下载背景，两种模式分别记住选择。侧翼关闭按钮统一为透明样式。",
+  "apkName": "VisionX-0.4.4-73aeed37.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.4/VisionX-0.4.4-73aeed37.apk",
+  "sha256": "73aeed37fbcbf3ff19cc1a0d5b846aa1557f93cc3a9939244b6d39274d05495c",
+  "sizeBytes": 90770039
 }
