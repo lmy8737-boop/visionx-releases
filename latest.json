@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 30,
-  "versionName": "0.4.9",
-  "tag": "v0.4.9",
+  "versionCode": 31,
+  "versionName": "0.4.10",
+  "tag": "v0.4.10",
   "publishedAt": "2026-12-21",
-  "changelog": "VR 播放新底栏：远近和俯仰用滑条，需捏合拖动才改变，注视不会误触；关闭和最小化移到底栏下方的窗口栏；音量可调到 200%（增强）",
-  "apkName": "VisionX-0.4.9-cad3e7b4.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.9/VisionX-0.4.9-cad3e7b4.apk",
-  "sha256": "cad3e7b4beb0316c1d73c31c5cab66f3c5047d4172621c280be4158a9af941ad",
-  "sizeBytes": 53113640
+  "changelog": "修复部分画质选项可见却无法选中的问题，优化腾讯视频网页全屏和画质选择。VR 控制栏移近，显示时柔和压暗背景，收起后恢复。",
+  "apkName": "VisionX-0.4.10-75673a04.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.10/VisionX-0.4.10-75673a04.apk",
+  "sha256": "75673a04ec0c2dc4813506d0fe4bdb24163f0a5e448590412781bb12d4f74b64",
+  "sizeBytes": 54171614
 }

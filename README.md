@@ -2,17 +2,17 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.4.9
+## VisionX 0.4.10
 
-**[下载 APK（53.1 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.9/VisionX-0.4.9-cad3e7b4.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.9)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（54.2 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.10/VisionX-0.4.10-75673a04.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.10)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-使用 0.2.3 至 0.4.8 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
+使用 0.2.3 至 0.4.9 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
 
 ### 这次更新了什么
 
-- **VR 播放底栏**　远近和俯仰改成滑条，捏合拖动才会改变，视线扫过不会误触；新增复位、回正。进度条更长。
-- **窗口栏**　最小化和关闭移到底栏下方的小窗口栏，样子与系统窗口栏一致。
-- **音量**　播放器音量不再在系统音量上打折；可以拖到 200% 增强，系统主音量仍需在 PICO 系统里调。
+- **画质菜单**　修复 B 站画质菜单上方的 4K、杜比等选项看得见却选不中的问题。
+- **VR 控制条**　控制条移到眼前更近的位置，显示时背景柔和压暗，看进度条不再重影。
+- **腾讯视频**　画质常驻底栏，点开就在按钮上方；点腾讯自己的全屏按钮也进入 VisionX 影院；去掉灰色底。
 
 ### 登录提示
 
@@ -36,12 +36,12 @@ VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分�
 ## 首次安装或从 0.2.2 升级
 
 1. 用 PICO 浏览器下载上方 APK。
-2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.9-cad3e7b4.apk`。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.10-75673a04.apk`。
 3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.4.9`，versionCode `30` |
-| 大小 | 53,113,640 字节 |
-| SHA-256 | `cad3e7b4beb0316c1d73c31c5cab66f3c5047d4172621c280be4158a9af941ad` |
+| 版本 | `0.4.10`，versionCode `31` |
+| 大小 | 54,171,614 字节 |
+| SHA-256 | `75673a04ec0c2dc4813506d0fe4bdb24163f0a5e448590412781bb12d4f74b64` |
