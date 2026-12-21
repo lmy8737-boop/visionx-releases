@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 28,
-  "versionName": "0.4.7",
-  "tag": "v0.4.7",
+  "versionCode": 29,
+  "versionName": "0.4.8",
+  "tag": "v0.4.8",
   "publishedAt": "2026-12-21",
-  "changelog": "VR 播放修正：画面大小、俯仰、高度可调，格式一级入口；新下载页；腾讯 QQ 扫码投屏到电脑；腾讯影院底栏加长；三个应用共用沉浸背景",
-  "apkName": "VisionX-0.4.7-adaead9b.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.7/VisionX-0.4.7-adaead9b.apk",
-  "sha256": "adaead9b12b416e6d25b4a637c47ef439cde33fe6bb7a3b1699682f9ce0bd596",
-  "sizeBytes": 89840839
+  "changelog": "新增「极空间」：直接浏览和播放 NAS 里的视频，支持续看与 VR 识别；安装包从 90MB 瘦身到 53MB，8K 星夜湖畔改为按需下载并在家族应用间共享；修正切到 VR 短片时从片尾开始播放",
+  "apkName": "VisionX-0.4.8-4f5ca89d.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.8/VisionX-0.4.8-4f5ca89d.apk",
+  "sha256": "4f5ca89d14c4ca257d863f81f17c5a6c1420de17ec395de7785852c3c9408b46",
+  "sizeBytes": 53030324
 }

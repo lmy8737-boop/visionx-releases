@@ -2,18 +2,17 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.4.7
+## VisionX 0.4.8
 
-**[下载 APK（89.8 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.7/VisionX-0.4.7-adaead9b.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.7)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（53.0 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.8/VisionX-0.4.8-4f5ca89d.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.8)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-使用 0.2.3 至 0.4.6 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
+使用 0.2.3 至 0.4.7 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
 
 ### 这次更新了什么
 
-- **VR 播放**　修正画面大小的方向，可调画面大小、俯仰和高度。「VR 格式」移到底栏一级入口，格式名称全部中文。已知格式直接进入 VR。
-- **下载**　全新缓存页，带缩略图、进度和注视删除。
-- **腾讯视频**　QQ 扫码时，已配对电脑实时显示登录画面，用手机扫电脑屏幕即可。影院底栏加长进度条，次要操作收进「更多」。
-- **家族共享**　VisionX、VisionHub、VisionX 浏览器共用已下载的沉浸背景，关于页显示底座版本。
+- **极空间**　侧栏新增「极空间」：在家直接浏览和播放 NAS 里的视频，记住目录和观看进度，VR 片自动识别。账号密码只加密保存在头显里。
+- **更小的安装包**　安装包从 90MB 减到 53MB。8K 星夜湖畔改为首次使用时下载，下载前先显示清晰度较低的版本；VisionX、VisionHub、浏览器共用同一份。
+- **修正**　切到很短的 VR 片时不再从片尾开始播放。
 
 ### 登录提示
 
@@ -37,12 +36,12 @@ VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分�
 ## 首次安装或从 0.2.2 升级
 
 1. 用 PICO 浏览器下载上方 APK。
-2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.7-adaead9b.apk`。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.8-4f5ca89d.apk`。
 3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.4.7`，versionCode `28` |
-| 大小 | 89,840,839 字节 |
-| SHA-256 | `adaead9b12b416e6d25b4a637c47ef439cde33fe6bb7a3b1699682f9ce0bd596` |
+| 版本 | `0.4.8`，versionCode `29` |
+| 大小 | 53,030,324 字节 |
+| SHA-256 | `4f5ca89d14c4ca257d863f81f17c5a6c1420de17ec395de7785852c3c9408b46` |
