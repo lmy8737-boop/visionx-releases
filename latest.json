@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 27,
-  "versionName": "0.4.6",
-  "tag": "v0.4.6",
+  "versionCode": 28,
+  "versionName": "0.4.7",
+  "tag": "v0.4.7",
   "publishedAt": "2026-12-21",
-  "changelog": "播放器改为独立窗口，关闭视频后片库保留。影院底栏精简为单行并加长进度条，前中后排收进「座位」。修复沉浸环境偏暗，新增「明暗」自动、白天、夜晚三档，切换先显示预览再换 8K。背景与视频缓存支持同时下载 5 个。",
-  "apkName": "VisionX-0.4.6-701bc39e.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.6/VisionX-0.4.6-701bc39e.apk",
-  "sha256": "701bc39e2c30083b38dc680d82bd6c0c68891a8dd436710f691165cdd4fa4db4",
-  "sizeBytes": 89610223
+  "changelog": "VR 播放修正：画面大小、俯仰、高度可调，格式一级入口；新下载页；腾讯 QQ 扫码投屏到电脑；腾讯影院底栏加长；三个应用共用沉浸背景",
+  "apkName": "VisionX-0.4.7-adaead9b.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.7/VisionX-0.4.7-adaead9b.apk",
+  "sha256": "adaead9b12b416e6d25b4a637c47ef439cde33fe6bb7a3b1699682f9ce0bd596",
+  "sizeBytes": 89840839
 }

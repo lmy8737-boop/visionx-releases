@@ -1,1 +1,1 @@
-701bc39e2c30083b38dc680d82bd6c0c68891a8dd436710f691165cdd4fa4db4  VisionX-0.4.6-701bc39e.apk
+adaead9b12b416e6d25b4a637c47ef439cde33fe6bb7a3b1699682f9ce0bd596  VisionX-0.4.7-adaead9b.apk
