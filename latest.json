@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 32,
-  "versionName": "0.4.11",
-  "tag": "v0.4.11",
+  "versionCode": 33,
+  "versionName": "0.4.12",
+  "tag": "v0.4.12",
   "publishedAt": "2026-12-21",
-  "changelog": "夸克点开直接播放，原画失败自动转码；VR 底栏改成单行，远近和俯仰放进「画面」；YouTube 只显示一层字幕，字幕更清楚；播放失败时可重新获取或切换线路。",
-  "apkName": "VisionX-0.4.11-30a1129f.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.11/VisionX-0.4.11-30a1129f.apk",
-  "sha256": "30a1129f24169e10055388b36c988f1bbda5442e425744e62dbde6f3c3ba6a9e",
-  "sizeBytes": 53263124
+  "changelog": "- 窗口紧贴画面，去掉视频下方的透明大边。屏外弹幕最多 3 行，屏内最多 5 行。\n- 各来源共用新版影院。前、中、后排选座菜单就近弹出，进度条保持稳定，移除常驻圆点，捏银幕即可唤回控制条。\n- B 站、YouTube 等支持拖动进度条预览画面。\n- 网页播放默认使用窗口模式，入口更名为「用 Vision 播放」。腾讯视频可在播放器内选清晰度，修正会员提示误报。\n- 左右双翼可同时打开，并按来源记住开关状态。\n- B 站播放页新增收藏按钮。\n- 夸克网盘支持原画播放、切换清晰度和自动加载同文件夹字幕。\n- 补齐按钮注视反馈，修正返回键顺序。控制条刚唤出时，误捏银幕不会再把它收起。",
+  "apkName": "VisionX-0.4.12-df351056.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.12/VisionX-0.4.12-df351056.apk",
+  "sha256": "df35105678965a4c934c8fcc11a4ef6323abfef941139786d2588f574c1746a4",
+  "sizeBytes": 55958813
 }
