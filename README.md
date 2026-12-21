@@ -2,22 +2,15 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.4.12
+## VisionX 0.4.13
 
-**[下载 APK（56.0 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.12/VisionX-0.4.12-df351056.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.12)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（64.7 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.13/VisionX-0.4.13-8def6466.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.13)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-使用 0.2.3 至 0.4.11 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
+使用 0.2.3 至 0.4.12 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
 
 ### 这次更新了什么
 
-- 窗口紧贴画面，去掉视频下方的透明大边。屏外弹幕最多 3 行，屏内最多 5 行。
-- 各来源共用新版影院。前、中、后排选座菜单就近弹出，进度条保持稳定，移除常驻圆点，捏银幕即可唤回控制条。
-- B 站、YouTube 等支持拖动进度条预览画面。
-- 网页播放默认使用窗口模式，入口更名为「用 Vision 播放」。腾讯视频可在播放器内选清晰度，修正会员提示误报。
-- 左右双翼可同时打开，并按来源记住开关状态。
-- B 站播放页新增收藏按钮。
-- 夸克网盘支持原画播放、切换清晰度和自动加载同文件夹字幕。
-- 补齐按钮注视反馈，修正返回键顺序。控制条刚唤出时，误捏银幕不会再把它收起。
+片库换新导航：左侧切换来源，上方切换分区，头像里是账户和更多入口。YouTube 有了原生的首页、订阅、搜索、频道、评论、历史和稍后观看。新增 X（推特）媒体瀑布流。夸克、极空间和本地视频可在线搜索字幕。内置 Tailscale，出门也能连家里的极空间（设置 → 连接家里网络）。播放时片库自动淡出，浏览页新增两侧信息栏。全应用统一材质、底栏和弹卡，影院新增退出圆点。改用正式版构建，启动更快。
 
 ### 登录提示
 
@@ -41,12 +34,12 @@ VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分�
 ## 首次安装或从 0.2.2 升级
 
 1. 用 PICO 浏览器下载上方 APK。
-2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.12-df351056.apk`。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.13-8def6466.apk`。
 3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.4.12`，versionCode `33` |
-| 大小 | 55,958,813 字节 |
-| SHA-256 | `df35105678965a4c934c8fcc11a4ef6323abfef941139786d2588f574c1746a4` |
+| 版本 | `0.4.13`，versionCode `34` |
+| 大小 | 64,710,427 字节 |
+| SHA-256 | `8def64668669f5096a47e298abb3dbc0a5cb68a0a74f28103b8cab8fb155a51c` |

@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 33,
-  "versionName": "0.4.12",
-  "tag": "v0.4.12",
+  "versionCode": 34,
+  "versionName": "0.4.13",
+  "tag": "v0.4.13",
   "publishedAt": "2026-12-21",
-  "changelog": "- 窗口紧贴画面，去掉视频下方的透明大边。屏外弹幕最多 3 行，屏内最多 5 行。\n- 各来源共用新版影院。前、中、后排选座菜单就近弹出，进度条保持稳定，移除常驻圆点，捏银幕即可唤回控制条。\n- B 站、YouTube 等支持拖动进度条预览画面。\n- 网页播放默认使用窗口模式，入口更名为「用 Vision 播放」。腾讯视频可在播放器内选清晰度，修正会员提示误报。\n- 左右双翼可同时打开，并按来源记住开关状态。\n- B 站播放页新增收藏按钮。\n- 夸克网盘支持原画播放、切换清晰度和自动加载同文件夹字幕。\n- 补齐按钮注视反馈，修正返回键顺序。控制条刚唤出时，误捏银幕不会再把它收起。",
-  "apkName": "VisionX-0.4.12-df351056.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.12/VisionX-0.4.12-df351056.apk",
-  "sha256": "df35105678965a4c934c8fcc11a4ef6323abfef941139786d2588f574c1746a4",
-  "sizeBytes": 55958813
+  "changelog": "片库换新导航：左侧切换来源，上方切换分区，头像里是账户和更多入口。YouTube 有了原生的首页、订阅、搜索、频道、评论、历史和稍后观看。新增 X（推特）媒体瀑布流。夸克、极空间和本地视频可在线搜索字幕。内置 Tailscale，出门也能连家里的极空间（设置 → 连接家里网络）。播放时片库自动淡出，浏览页新增两侧信息栏。全应用统一材质、底栏和弹卡，影院新增退出圆点。改用正式版构建，启动更快。",
+  "apkName": "VisionX-0.4.13-8def6466.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.13/VisionX-0.4.13-8def6466.apk",
+  "sha256": "8def64668669f5096a47e298abb3dbc0a5cb68a0a74f28103b8cab8fb155a51c",
+  "sizeBytes": 64710427
 }
