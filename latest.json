@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 44,
-  "versionName": "0.4.23",
-  "tag": "v0.4.23",
+  "versionCode": 45,
+  "versionName": "0.4.24",
+  "tag": "v0.4.24",
   "publishedAt": "2026-12-22",
-  "changelog": "控制条看着就不消失；新增极空间外网线路，片库存在你自己的极空间里，换设备不用重扫；影片文件夹可一次选好几个再扫描；腾讯推荐持续加载并加频道和筛选；YouTube 加 Shorts 和话题分类。",
-  "apkName": "VisionX-0.4.23-a6a8ca43.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.23/VisionX-0.4.23-a6a8ca43.apk",
-  "sha256": "a6a8ca4373374c01cfcaffdd2603e37e33ae72d9e60019c44e14eedfe67a363a",
-  "sizeBytes": 65845705
+  "changelog": "新增私人影库：自选文件夹，自动扫描成墙，自动截帧封面；联网配封面默认关闭。影片横幅取景调整。",
+  "apkName": "VisionX-0.4.24-8c7bc7e4.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.24/VisionX-0.4.24-8c7bc7e4.apk",
+  "sha256": "8c7bc7e4e47c5ee5145c7630940d390e35c424e1b0ce1e9444f5647f1f60961a",
+  "sizeBytes": 65944009
 }
