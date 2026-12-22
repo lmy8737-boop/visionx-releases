@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 37,
-  "versionName": "0.4.16",
-  "tag": "v0.4.16",
+  "versionCode": 38,
+  "versionName": "0.4.17",
+  "tag": "v0.4.17",
   "publishedAt": "2026-12-22",
-  "changelog": "影片的 × 只关影片，关完回到片库。控制条移到画面下方并自动隐藏，位置可在播放设置里改。清晰度位置固定，两翼更紧凑，影院和 VR 的圆点随控制条出现、注视变 × 关影片。VR 设置加入远近、俯仰、高度。影视库有扫描进度。遇到二维码自动弹出电脑接力，家庭网络页也有。",
-  "apkName": "VisionX-0.4.16-58a002fe.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.16/VisionX-0.4.16-58a002fe.apk",
-  "sha256": "58a002fe84173e307bc07711f5591116125b8067184dd2e4be90413404c0e416",
-  "sizeBytes": 65369086
+  "changelog": "关掉影片后系统圆球会跟着主界面一起回来。默认位置的按钮名字不再被画面挡住。VR 里低头不再冒 ×，× 随控制条出现，看向场景左右边缘也有。「用 VR 观看」更显眼，躺姿巨幕移到最下面。YouTube 首页能一直往下刷。推特改成三列卡片、不断加载。家庭网络扫码登录更稳。",
+  "apkName": "VisionX-0.4.17-80694a48.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.17/VisionX-0.4.17-80694a48.apk",
+  "sha256": "80694a48e27fc621d0e3cf706b93d22fb2b5edc06338b96f41907727fc2f6fb1",
+  "sizeBytes": 65438502
 }
