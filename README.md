@@ -2,15 +2,15 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.4.14
+## VisionX 0.4.15
 
-**[下载 APK（65.2 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.14/VisionX-0.4.14-ba55d92c.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.14)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（65.2 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.15/VisionX-0.4.15-fdde2028.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.15)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-使用 0.2.3 至 0.4.13 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
+使用 0.2.3 至 0.4.14 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
 
 ### 这次更新了什么
 
-夸克、极空间和本地视频有了影视库：海报墙、电影与剧集详情、演员、多版本选择、分季选集和续播，认错的片子可手动更正。4K 大片起播更快，可切换音轨和蓝光图形字幕，剧集结尾提示下一集。腾讯视频有了原生的推荐、电视剧、电影、综艺、动漫和搜索，播放仍用官方网页播放器。来源栏移到窗口外侧，图标更好认。修复竖屏视频播放时退回片库。遇到设备解不了的格式，可直接用系统播放器打开。
+修复左侧来源栏的注视动效：看向图标时图标上抬、名字浮现；已选中的图标同样有反馈。
 
 ### 登录提示
 
@@ -34,12 +34,12 @@ VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分�
 ## 首次安装或从 0.2.2 升级
 
 1. 用 PICO 浏览器下载上方 APK。
-2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.14-ba55d92c.apk`。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.15-fdde2028.apk`。
 3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.4.14`，versionCode `35` |
-| 大小 | 65,189,494 字节 |
-| SHA-256 | `ba55d92c215d96d822834fcb2ad05b86a298fcd7ef526c71d5631f1e0129055c` |
+| 版本 | `0.4.15`，versionCode `36` |
+| 大小 | 65,205,878 字节 |
+| SHA-256 | `fdde2028b0c6c188870fdd000a7c3c0c0e8923cade98b2d0ec7458b8064a000e` |
