@@ -2,18 +2,17 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.4.24
+## VisionX 0.4.25
 
-**[下载 APK（65.9 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.24/VisionX-0.4.24-8c7bc7e4.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.24)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（66.0 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.25/VisionX-0.4.25-38341a94.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.25)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-使用 0.2.3 至 0.4.23 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
+使用 0.2.3 至 0.4.24 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
 
 ### 这次更新了什么
 
-- **私人影库**　极空间账户菜单里新增一个单独的片库。自己选文件夹，选完自动扫描成墙，以后新增的会自动补上。选进来的文件夹会从普通片库拿掉，不出现在首页、搜索、历史和合并片库里。记录只存在这台头显上。
-- **自动封面**　没有海报的视频从片子里截一帧做封面，避开片头，去掉黑边。片名自动去掉网址和压制标记。
-- **联网配封面**　默认关闭。开启后可以配上正式海报和演员，点演员头像看这个人的全部影片。私人影库里的影片也不会自动搜索在线字幕，点了才搜。
-- **影片详情**　横幅画面取景调整，人物的头不再容易被切掉。
+- **极空间只有一个了**　一次登录、一份片库、一份播放进度。在外面走极空间外网，回到家自动改成直连，不用选线路。播放途中直连断开会自动接着走外网。
+- **极空间线路**　「我的 → 设置 → 极空间线路」可以看到现在走的是哪条。Tailscale 变成备用开关，默认关闭，打开后也用同一份登录和片库。
+- **看过的进度**　以前在家里网络线路看到一半的影片，进度会自动搬过来。
 
 ### 登录提示
 
@@ -37,12 +36,12 @@ VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分�
 ## 首次安装或从 0.2.2 升级
 
 1. 用 PICO 浏览器下载上方 APK。
-2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.24-8c7bc7e4.apk`。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.25-38341a94.apk`。
 3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.4.24`，versionCode `45` |
-| 大小 | 65,944,009 字节 |
-| SHA-256 | `8c7bc7e4e47c5ee5145c7630940d390e35c424e1b0ce1e9444f5647f1f60961a` |
+| 版本 | `0.4.25`，versionCode `46` |
+| 大小 | 65,960,393 字节 |
+| SHA-256 | `38341a9465bd4a3f927d94f5c926e5cbba231df2c1a500692a587e37ba7e5471` |

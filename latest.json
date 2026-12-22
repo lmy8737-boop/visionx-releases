@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 45,
-  "versionName": "0.4.24",
-  "tag": "v0.4.24",
+  "versionCode": 46,
+  "versionName": "0.4.25",
+  "tag": "v0.4.25",
   "publishedAt": "2026-12-22",
-  "changelog": "新增私人影库：自选文件夹，自动扫描成墙，自动截帧封面；联网配封面默认关闭。影片横幅取景调整。",
-  "apkName": "VisionX-0.4.24-8c7bc7e4.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.24/VisionX-0.4.24-8c7bc7e4.apk",
-  "sha256": "8c7bc7e4e47c5ee5145c7630940d390e35c424e1b0ce1e9444f5647f1f60961a",
-  "sizeBytes": 65944009
+  "changelog": "极空间只有一个了：在外走外网，在家自动直连，一次登录、一份片库和进度。Tailscale 变成默认关闭的备用开关。",
+  "apkName": "VisionX-0.4.25-38341a94.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.25/VisionX-0.4.25-38341a94.apk",
+  "sha256": "38341a9465bd4a3f927d94f5c926e5cbba231df2c1a500692a587e37ba7e5471",
+  "sizeBytes": 65960393
 }
