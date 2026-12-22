@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 43,
-  "versionName": "0.4.22",
-  "tag": "v0.4.22",
+  "versionCode": 44,
+  "versionName": "0.4.23",
+  "tag": "v0.4.23",
   "publishedAt": "2026-12-22",
-  "changelog": "修复腾讯视频和 YouTube 点右上角小头像没有任何菜单弹出的问题。",
-  "apkName": "VisionX-0.4.22-eccea193.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.22/VisionX-0.4.22-eccea193.apk",
-  "sha256": "eccea1936c1586a8f518046c3233b162f4dc001de8cc12455e927b0dfd9a6a03",
-  "sizeBytes": 65620682
+  "changelog": "控制条看着就不消失；新增极空间外网线路，片库存在你自己的极空间里，换设备不用重扫；影片文件夹可一次选好几个再扫描；腾讯推荐持续加载并加频道和筛选；YouTube 加 Shorts 和话题分类。",
+  "apkName": "VisionX-0.4.23-a6a8ca43.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.23/VisionX-0.4.23-a6a8ca43.apk",
+  "sha256": "a6a8ca4373374c01cfcaffdd2603e37e33ae72d9e60019c44e14eedfe67a363a",
+  "sizeBytes": 65845705
 }
