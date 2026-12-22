@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 46,
-  "versionName": "0.4.25",
-  "tag": "v0.4.25",
+  "versionCode": 47,
+  "versionName": "0.4.26",
+  "tag": "v0.4.26",
   "publishedAt": "2026-12-22",
-  "changelog": "极空间只有一个了：在外走外网，在家自动直连，一次登录、一份片库和进度。Tailscale 变成默认关闭的备用开关。",
-  "apkName": "VisionX-0.4.25-38341a94.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.25/VisionX-0.4.25-38341a94.apk",
-  "sha256": "38341a9465bd4a3f927d94f5c926e5cbba231df2c1a500692a587e37ba7e5471",
-  "sizeBytes": 65960393
+  "changelog": "新片库：首页、电影、剧集、动画、更多，极空间、夸克、本地同一套布局；右侧筛选画质、评分、地区、主演、类型、年代；按演员找片；文件夹可指定类别。",
+  "apkName": "VisionX-0.4.26-75623272.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.26/VisionX-0.4.26-75623272.apk",
+  "sha256": "756232729de5f68d31d3d96fcc1a94649b0648dc07474b779c56f96f7e97bcbd",
+  "sizeBytes": 66091465
 }

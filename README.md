@@ -2,17 +2,18 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.4.25
+## VisionX 0.4.26
 
-**[下载 APK（66.0 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.25/VisionX-0.4.25-38341a94.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.25)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（66.1 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.26/VisionX-0.4.26-75623272.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.26)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-使用 0.2.3 至 0.4.24 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
+使用 0.2.3 至 0.4.25 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
 
 ### 这次更新了什么
 
-- **极空间只有一个了**　一次登录、一份片库、一份播放进度。在外面走极空间外网，回到家自动改成直连，不用选线路。播放途中直连断开会自动接着走外网。
-- **极空间线路**　「我的 → 设置 → 极空间线路」可以看到现在走的是哪条。Tailscale 变成备用开关，默认关闭，打开后也用同一份登录和片库。
-- **看过的进度**　以前在家里网络线路看到一半的影片，进度会自动搬过来。
+- **新片库**　极空间、夸克、本地换成同一套布局：首页、电影、剧集、动画、更多。「更多」里有体育赛事、演唱会、纪录片、历史和文件。
+- **筛选**　捏右上角「筛选」，右侧打开画质、评分、地区、主演、类型、年代，选中立刻生效，可以连着选。
+- **按演员找片**　在影片详情里捏演员头像，看片库里这个人的全部影片。
+- **文件夹类别**　影片文件夹页可以给每个文件夹指定类别，不选就自动判断。
 
 ### 登录提示
 
@@ -36,12 +37,12 @@ VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分�
 ## 首次安装或从 0.2.2 升级
 
 1. 用 PICO 浏览器下载上方 APK。
-2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.25-38341a94.apk`。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.26-75623272.apk`。
 3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.4.25`，versionCode `46` |
-| 大小 | 65,960,393 字节 |
-| SHA-256 | `38341a9465bd4a3f927d94f5c926e5cbba231df2c1a500692a587e37ba7e5471` |
+| 版本 | `0.4.26`，versionCode `47` |
+| 大小 | 66,091,465 字节 |
+| SHA-256 | `756232729de5f68d31d3d96fcc1a94649b0648dc07474b779c56f96f7e97bcbd` |
