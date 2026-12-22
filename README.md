@@ -2,21 +2,20 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.4.18
+## VisionX 0.4.19
 
-**[下载 APK（65.5 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.18/VisionX-0.4.18-d813225d.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.18)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（65.6 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.19/VisionX-0.4.19-febecad0.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.19)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-使用 0.2.3 至 0.4.17 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
+使用 0.2.3 至 0.4.18 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
 
 ### 这次更新了什么
 
-- **控制条**　往下一拉就收起，从按钮上开始拉也不会误触。捏时间文字，或画面与控制条之间的空处，同样能收起。捏两下画面播放或暂停。
-- **腾讯、YouTube**　影片在独立窗口播放，关掉后回到主界面，在主界面再关才退出应用。
-- **选集**　腾讯电视剧的左侧面板可以选集，在原窗口直接换。夸克和家庭存储的剧集显示第几集、标题和剧照。
-- **影视库**　认得更多文件夹和文件命名，在后台自动扫描，去看别的内容也不会中断。
-- **夸克**　原画被网盘拒绝时说明原因，并自动换到最清晰的转码。
-- **字幕**　回到画面下方，可选首选语言、大小和样式。
-- **电脑接力**　头显开着代理也能使用，电脑打不开网页时请换备用地址。
+- **过渡动画**　开片、关片，以及在窗口、沉浸、影院和 VR 之间切换，都改为柔和衔接。场景先亮起，影片再过去，播放不中断。
+- **退出 VR**　修复退出 VR 后立刻关闭影片会让应用退出的问题。
+- **腾讯、YouTube**　从影院返回网页时，页面排好后再淡入，不再闪一下。
+- **重点按钮**　「用 Vision 播放」「用 VR 观看」「播放」等按钮统一样式，每页只突出一个。
+- **选中项**　菜单和左右面板里正在播放或已选中的一行改为安静的玻璃底，不抢影片的亮度。
+- **VR 设置**　「用 VR 观看」固定在最上方，选投影方式时列表不再跳动。
 
 ### 登录提示
 
@@ -40,12 +39,12 @@ VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分�
 ## 首次安装或从 0.2.2 升级
 
 1. 用 PICO 浏览器下载上方 APK。
-2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.18-d813225d.apk`。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.19-febecad0.apk`。
 3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.4.18`，versionCode `39` |
-| 大小 | 65,538,734 字节 |
-| SHA-256 | `d813225d4479ab8b20dc92a8a673c1e51e10992c4c8ff810dc6886005e783fb9` |
+| 版本 | `0.4.19`，versionCode `40` |
+| 大小 | 65,587,914 字节 |
+| SHA-256 | `febecad0f0531ade0d87da0d125d10909f6270dca495c92cc40a8b59203db92e` |

@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 39,
-  "versionName": "0.4.18",
-  "tag": "v0.4.18",
+  "versionCode": 40,
+  "versionName": "0.4.19",
+  "tag": "v0.4.19",
   "publishedAt": "2026-12-22",
-  "changelog": "控制条更好收：往下一拉，或捏时间文字和画面下方的空处。捏两下播放/暂停。腾讯、YouTube 影片在独立窗口播放，关掉就回主界面。腾讯电视剧、夸克剧集有选集，夸克集名更清楚。影视库认得更多片名，并在后台自动扫描。YouTube 字幕回到画面下方，可选首选语言。开着代理也能用电脑接力。",
-  "apkName": "VisionX-0.4.18-d813225d.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.18/VisionX-0.4.18-d813225d.apk",
-  "sha256": "d813225d4479ab8b20dc92a8a673c1e51e10992c4c8ff810dc6886005e783fb9",
-  "sizeBytes": 65538734
+  "changelog": "打磨全部过渡动画：开片、关片、切换窗口、沉浸、影院和 VR 都柔和衔接，场景先亮起，影片再过去。修复退出 VR 后立刻关片会退出应用。每页最重要的按钮样式统一，选中项更安静。腾讯、YouTube 从影院返回网页不再闪。",
+  "apkName": "VisionX-0.4.19-febecad0.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.19/VisionX-0.4.19-febecad0.apk",
+  "sha256": "febecad0f0531ade0d87da0d125d10909f6270dca495c92cc40a8b59203db92e",
+  "sizeBytes": 65587914
 }
