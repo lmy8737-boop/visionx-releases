@@ -2,17 +2,16 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.4.21
+## VisionX 0.4.22
 
-**[下载 APK（65.6 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.21/VisionX-0.4.21-20d9f72f.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.21)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（65.6 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.22/VisionX-0.4.22-eccea193.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.22)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-使用 0.2.3 至 0.4.20 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
+使用 0.2.3 至 0.4.21 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
 
 ### 这次更新了什么
 
-- **家里的 NAS**　开着代理软件时，内置 Tailscale 也会先尝试直接连回家，不再一律经过代理绕路。
-- **家庭网络页**　写明现在是直连还是绕路中转，绕路时给出处理办法。
-- 上一版（0.4.20）修复的腾讯视频只能看约 3 分钟，也包含在内。
+- **账户菜单**　修复腾讯视频和 YouTube 点右上角小头像没有任何菜单弹出的问题。
+- 上一版（0.4.21）的家里 NAS 直连优化也包含在内。
 
 ### 登录提示
 
@@ -36,12 +35,12 @@ VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分�
 ## 首次安装或从 0.2.2 升级
 
 1. 用 PICO 浏览器下载上方 APK。
-2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.21-20d9f72f.apk`。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.22-eccea193.apk`。
 3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.4.21`，versionCode `42` |
+| 版本 | `0.4.22`，versionCode `43` |
 | 大小 | 65,620,682 字节 |
-| SHA-256 | `20d9f72fb3505656258a90daaf85ec74a6d2fa9a65aa28c4163ce20dde1550c3` |
+| SHA-256 | `eccea1936c1586a8f518046c3233b162f4dc001de8cc12455e927b0dfd9a6a03` |
