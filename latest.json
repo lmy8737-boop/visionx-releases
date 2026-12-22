@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 43,
-  "versionName": "0.4.22",
-  "tag": "v0.4.22",
+  "versionCode": 42,
+  "versionName": "0.4.21",
+  "tag": "v0.4.21",
   "publishedAt": "2026-12-22",
-  "changelog": "修复腾讯视频和 YouTube 点右上角小头像没有任何菜单弹出的问题。",
-  "apkName": "VisionX-0.4.22-eccea193.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.22/VisionX-0.4.22-eccea193.apk",
-  "sha256": "eccea1936c1586a8f518046c3233b162f4dc001de8cc12455e927b0dfd9a6a03",
+  "changelog": "连家里的 NAS 更快：开着代理软件时，Tailscale 也会先尝试直接连回家，不再一律经过代理绕路。家庭网络页会写明现在是直连还是绕路中转，绕路时给出处理办法。",
+  "apkName": "VisionX-0.4.21-20d9f72f.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.21/VisionX-0.4.21-20d9f72f.apk",
+  "sha256": "20d9f72fb3505656258a90daaf85ec74a6d2fa9a65aa28c4163ce20dde1550c3",
   "sizeBytes": 65620682
 }
