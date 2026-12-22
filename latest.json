@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 38,
-  "versionName": "0.4.17",
-  "tag": "v0.4.17",
+  "versionCode": 39,
+  "versionName": "0.4.18",
+  "tag": "v0.4.18",
   "publishedAt": "2026-12-22",
-  "changelog": "关掉影片后系统圆球会跟着主界面一起回来。默认位置的按钮名字不再被画面挡住。VR 里低头不再冒 ×，× 随控制条出现，看向场景左右边缘也有。「用 VR 观看」更显眼，躺姿巨幕移到最下面。YouTube 首页能一直往下刷。推特改成三列卡片、不断加载。家庭网络扫码登录更稳。",
-  "apkName": "VisionX-0.4.17-80694a48.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.17/VisionX-0.4.17-80694a48.apk",
-  "sha256": "80694a48e27fc621d0e3cf706b93d22fb2b5edc06338b96f41907727fc2f6fb1",
-  "sizeBytes": 65438502
+  "changelog": "控制条更好收：往下一拉，或捏时间文字和画面下方的空处。捏两下播放/暂停。腾讯、YouTube 影片在独立窗口播放，关掉就回主界面。腾讯电视剧、夸克剧集有选集，夸克集名更清楚。影视库认得更多片名，并在后台自动扫描。YouTube 字幕回到画面下方，可选首选语言。开着代理也能用电脑接力。",
+  "apkName": "VisionX-0.4.18-d813225d.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.18/VisionX-0.4.18-d813225d.apk",
+  "sha256": "d813225d4479ab8b20dc92a8a673c1e51e10992c4c8ff810dc6886005e783fb9",
+  "sizeBytes": 65538734
 }
