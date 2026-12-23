@@ -2,19 +2,21 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.4.27
+## VisionX 0.4.28
 
-**[下载 APK（26.8 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.27/VisionX-0.4.27-c87720f4.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.27)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（26.8 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.28/VisionX-0.4.28-1a40ea55.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.28)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-使用 0.2.3 至 0.4.26 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
+使用 0.2.3 至 0.4.27 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
 
 ### 这次更新了什么
 
-- **VR 大片闪退**　修复高码率影片预读占满内存导致的闪退，预读量现在按头显内存自动收住。
-- **电影音轨**　DTS、DTS-HD、TrueHD 等光盘音轨现在能直接播放，支持 7.1 声道。
-- **短视频翻页**　看 Shorts 时望向画面左右两侧，浮出箭头，捏一下翻到上一条或下一条，窗口和影院都可以。
-- **影院更稳**　在影院里连续换短视频不再黑屏或退回网页。
-- **安装包更小**　从 67 MB 降到约 27 MB，更新下载更快。
+- **看过去才浮现**　眼睛看向画面两侧，浮出选集、弹幕等页名，捏一下直接打开；看画面下沿，浮出进度和剩余时间。
+- **海报直接播**　看向海报浮出播放键和剩余时间，捏一下从上次的位置接着看。
+- **片库翻页**　看向窗口右侧，浮出「下一页」和「最上」，不用一直拖。
+- **影院换座位**　低头就能选前排、中排、后排，抬头可以切到躺平观看。
+- **外网看片更顺**　某条连接变慢时自动换新的，起播和拖动等待更短；大片预读更多，内存占用更稳。
+- **VR 更清晰**　环绕视频默认用账号能看的最高画质，不再停在 1080p；相机直出的 VR180 影片识别更准。
+- **VR 更专注**　控制条只用捏合呼出，往下看不会再跳出来。
 
 ### 登录提示
 
@@ -38,12 +40,12 @@ VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分�
 ## 首次安装或从 0.2.2 升级
 
 1. 用 PICO 浏览器下载上方 APK。
-2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.27-c87720f4.apk`。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.28-1a40ea55.apk`。
 3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.4.27`，versionCode `48` |
-| 大小 | 26,812,764 字节 |
-| SHA-256 | `c87720f4db1f1d3e809e60bccfdfc0c3b3a7909e36e60f54bec737594fd02e0f` |
+| 版本 | `0.4.28`，versionCode `49` |
+| 大小 | 26,844,600 字节 |
+| SHA-256 | `1a40ea55b330e43e45dc5d44c51da5e84a1abf00ec7786b0d4d54f3c8bd65ff8` |
