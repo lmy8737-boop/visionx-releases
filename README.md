@@ -2,13 +2,17 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.4.31
+## VisionX 0.4.32
 
-**[下载 APK（27.0 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.31/VisionX-0.4.31-fda5fb6a.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.31)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（27.1 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.32/VisionX-0.4.32-95d74321.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.32)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-使用 0.2.3 至 0.4.30 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
+使用 0.2.3 至 0.4.31 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
 
 ### 这次更新了什么
+
+- **私人影库可以加密码锁**　默认关闭，在「我的 → 设置 → 私人影库密码」打开。打开后，重开应用、离开或摘下头显超过一分钟，进私人影库要先输密码。添加过私人文件夹的，「文件」和「影视文件夹」也用同一个密码。看片时不会被打断，其他片源照旧。
+
+### 上一版的主要变化
 
 - **影院多了两个影厅**　「巨幕影厅」是贴着大弧幕的阶梯厅，「云海空岛」把银幕挂在云上。在影院的座位卡里下载、切换和删除，各约 8 MB，不占安装包。
 - **能看头显里自己下载的影片**　「我的」里的「缓存与本机视频」，列出浏览器下载或从电脑拷进来的影片，按文件夹浏览，标了 VR180 的能直接选 VR 观看。第一次打开需要允许读取视频。
@@ -39,12 +43,12 @@ VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分�
 ## 首次安装或从 0.2.2 升级
 
 1. 用 PICO 浏览器下载上方 APK。
-2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.31-fda5fb6a.apk`。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.32-95d74321.apk`。
 3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.4.31`，versionCode `52` |
-| 大小 | 27,036,272 字节 |
-| SHA-256 | `fda5fb6a66be93c997ea9bd4ce3a7be05d7acdacc2a9929192fd45191ffb0e78` |
+| 版本 | `0.4.32`，versionCode `53` |
+| 大小 | 27,059,388 字节 |
+| SHA-256 | `95d74321125ec3274ddb946f2ccb7b1e62bfa5d870d764efb5ec130b1067f3ff` |

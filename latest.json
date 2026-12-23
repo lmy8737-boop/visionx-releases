@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 52,
-  "versionName": "0.4.31",
-  "tag": "v0.4.31",
+  "versionCode": 53,
+  "versionName": "0.4.32",
+  "tag": "v0.4.32",
   "publishedAt": "2026-12-23",
-  "changelog": "影院新增巨幕影厅和云海空岛；可以看头显里自己下载的影片；点开环绕片一气呵成，双眼片自动对焦。",
-  "apkName": "VisionX-0.4.31-fda5fb6a.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.31/VisionX-0.4.31-fda5fb6a.apk",
-  "sha256": "fda5fb6a66be93c997ea9bd4ce3a7be05d7acdacc2a9929192fd45191ffb0e78",
-  "sizeBytes": 27036272
+  "changelog": "私人影库可以加密码锁，默认关闭，在「我的 → 设置 → 私人影库密码」打开。",
+  "apkName": "VisionX-0.4.32-95d74321.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.32/VisionX-0.4.32-95d74321.apk",
+  "sha256": "95d74321125ec3274ddb946f2ccb7b1e62bfa5d870d764efb5ec130b1067f3ff",
+  "sizeBytes": 27059388
 }
