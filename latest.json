@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 50,
-  "versionName": "0.4.29",
-  "tag": "v0.4.29",
+  "versionCode": 51,
+  "versionName": "0.4.30",
+  "tag": "v0.4.30",
   "publishedAt": "2026-12-23",
-  "changelog": "B 站和 YouTube 都有「VR」分类：360° 全景、VR180、3D 影片一处看；YouTube 全景可以环绕观看，左右 3D 片直接合成立体；转头看身后不再变黑；人物比例更自然，自动识别会说明结果；「远近」「高低」「身形」「立体」各管一件事。",
-  "apkName": "VisionX-0.4.29-31c07296.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.29/VisionX-0.4.29-31c07296.apk",
-  "sha256": "31c0729624ce53103447383511f5035b678446f219f963d780d2ad1a7f4fd0c2",
-  "sizeBytes": 26897464
+  "changelog": "YouTube 环绕片每幅只画一次，减少闪动；VR 里低头、抬头、转头都能捏出控制条，出现在正看的方向；立体 VR 片控制条移近，减轻重影；支持 YouTube 的 3D 360° 影片；修复切换清晰度时闪退",
+  "apkName": "VisionX-0.4.30-11b55fcb.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.30/VisionX-0.4.30-11b55fcb.apk",
+  "sha256": "11b55fcbb0d46ec37cc4aaa6e03b3b23ebc969cb78342d6fede9e9a2b3a3a79a",
+  "sizeBytes": 26905864
 }
