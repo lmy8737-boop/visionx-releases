@@ -2,21 +2,20 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.4.30
+## VisionX 0.4.31
 
-**[下载 APK（26.9 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.30/VisionX-0.4.30-11b55fcb.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.30)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（27.0 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.31/VisionX-0.4.31-fda5fb6a.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.31)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-使用 0.2.3 至 0.4.29 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
+使用 0.2.3 至 0.4.30 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
 
 ### 这次更新了什么
 
-- **YouTube 环绕播放的画面处理重做**　以前同一幅画面会重复提交多次，可能造成高频闪动；现在每幅只画一次，也更省电、更凉。
-- **YouTube 环绕片切换清晰度不再闪退**　升到 4K 的瞬间有时会退出应用，已修复。
-- **从「VR」分类点开的影片会自己开始播**　个别影片以前会停在网页上等你点播放。
-- **退出环绕更稳**　网页短暂没反应时画面会留住，不再马上掉回窗口；切回平面观看按影片真正的位置接着放。
-- **VR 里看着哪里捏都有反应**　低头、抬头、转头都能捏出控制条，它会出现在你正看的方向。
-- **立体 VR 片的控制条更清楚**　控制条和字幕移到人物前面，背景再压暗一点，减轻重影和对不上焦。
-- **YouTube 的 3D 360° 影片能立体看了**　以前画面是拼图状的，现在正确展开，左右眼各看各的。
+- **影院多了两个影厅**　「巨幕影厅」是贴着大弧幕的阶梯厅，「云海空岛」把银幕挂在云上。在影院的座位卡里下载、切换和删除，各约 8 MB，不占安装包。
+- **能看头显里自己下载的影片**　「我的」里的「缓存与本机视频」，列出浏览器下载或从电脑拷进来的影片，按文件夹浏览，标了 VR180 的能直接选 VR 观看。第一次打开需要允许读取视频。
+- **点开环绕片不再弹两下**　封面先柔和垫底，画面再从黑里亮起，一个动作进场。
+- **双眼环绕片自动对焦**　开播约两秒自动调到舒服的远近，不用每部手调；上一部的调整不会带到下一部。
+- **环绕画面更自然**　低头进片地平线仍是平的，半球边缘和脚下柔和收黑，不再有硬黑边。
+- **长列表翻页后返回键一次生效**　以前翻过页要多按一次。
 
 ### 登录提示
 
@@ -40,12 +39,12 @@ VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分�
 ## 首次安装或从 0.2.2 升级
 
 1. 用 PICO 浏览器下载上方 APK。
-2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.30-11b55fcb.apk`。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.31-fda5fb6a.apk`。
 3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.4.30`，versionCode `51` |
-| 大小 | 26,905,864 字节 |
-| SHA-256 | `11b55fcbb0d46ec37cc4aaa6e03b3b23ebc969cb78342d6fede9e9a2b3a3a79a` |
+| 版本 | `0.4.31`，versionCode `52` |
+| 大小 | 27,036,272 字节 |
+| SHA-256 | `fda5fb6a66be93c997ea9bd4ce3a7be05d7acdacc2a9929192fd45191ffb0e78` |

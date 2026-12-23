@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 51,
-  "versionName": "0.4.30",
-  "tag": "v0.4.30",
+  "versionCode": 52,
+  "versionName": "0.4.31",
+  "tag": "v0.4.31",
   "publishedAt": "2026-12-23",
-  "changelog": "YouTube 环绕片每幅只画一次，减少闪动；VR 里低头、抬头、转头都能捏出控制条，出现在正看的方向；立体 VR 片控制条移近，减轻重影；支持 YouTube 的 3D 360° 影片；修复切换清晰度时闪退",
-  "apkName": "VisionX-0.4.30-11b55fcb.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.30/VisionX-0.4.30-11b55fcb.apk",
-  "sha256": "11b55fcbb0d46ec37cc4aaa6e03b3b23ebc969cb78342d6fede9e9a2b3a3a79a",
-  "sizeBytes": 26905864
+  "changelog": "影院新增巨幕影厅和云海空岛；可以看头显里自己下载的影片；点开环绕片一气呵成，双眼片自动对焦。",
+  "apkName": "VisionX-0.4.31-fda5fb6a.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.31/VisionX-0.4.31-fda5fb6a.apk",
+  "sha256": "fda5fb6a66be93c997ea9bd4ce3a7be05d7acdacc2a9929192fd45191ffb0e78",
+  "sizeBytes": 27036272
 }
