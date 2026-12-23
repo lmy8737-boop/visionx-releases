@@ -2,18 +2,19 @@
 
 VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分发安装包、版本清单和校验信息。应用源码单独管理。
 
-## VisionX 0.4.26
+## VisionX 0.4.27
 
-**[下载 APK（66.1 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.26/VisionX-0.4.26-75623272.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.26)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
+**[下载 APK（26.8 MB）](https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.27/VisionX-0.4.27-c87720f4.apk)**　·　[发布页](https://github.com/lmy8737-boop/visionx-releases/releases/tag/v0.4.27)　·　[版本清单](https://raw.githubusercontent.com/lmy8737-boop/visionx-releases/main/latest.json)
 
-使用 0.2.3 至 0.4.25 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
+使用 0.2.3 至 0.4.26 的用户可在「我的 → 检查更新」下载，退出当前播放后按系统提示确认覆盖安装。无需卸载旧版。
 
 ### 这次更新了什么
 
-- **新片库**　极空间、夸克、本地换成同一套布局：首页、电影、剧集、动画、更多。「更多」里有体育赛事、演唱会、纪录片、历史和文件。
-- **筛选**　捏右上角「筛选」，右侧打开画质、评分、地区、主演、类型、年代，选中立刻生效，可以连着选。
-- **按演员找片**　在影片详情里捏演员头像，看片库里这个人的全部影片。
-- **文件夹类别**　影片文件夹页可以给每个文件夹指定类别，不选就自动判断。
+- **VR 大片闪退**　修复高码率影片预读占满内存导致的闪退，预读量现在按头显内存自动收住。
+- **电影音轨**　DTS、DTS-HD、TrueHD 等光盘音轨现在能直接播放，支持 7.1 声道。
+- **短视频翻页**　看 Shorts 时望向画面左右两侧，浮出箭头，捏一下翻到上一条或下一条，窗口和影院都可以。
+- **影院更稳**　在影院里连续换短视频不再黑屏或退回网页。
+- **安装包更小**　从 67 MB 降到约 27 MB，更新下载更快。
 
 ### 登录提示
 
@@ -37,12 +38,12 @@ VisionX 是面向 PICO Space Pro 的空间影音客户端。本仓库用于分�
 ## 首次安装或从 0.2.2 升级
 
 1. 用 PICO 浏览器下载上方 APK。
-2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.26-75623272.apk`。
+2. 退出正在播放的 VisionX，用系统「文件管理」打开 `VisionX-0.4.27-c87720f4.apk`。
 3. 按系统提示完成安装。今后可在「我的」页检查更新，安装前由用户确认。
 
 | 安装包信息 | 值 |
 | --- | --- |
 | 包名 | `cn.orbit.pilimr` |
-| 版本 | `0.4.26`，versionCode `47` |
-| 大小 | 66,091,465 字节 |
-| SHA-256 | `756232729de5f68d31d3d96fcc1a94649b0648dc07474b779c56f96f7e97bcbd` |
+| 版本 | `0.4.27`，versionCode `48` |
+| 大小 | 26,812,764 字节 |
+| SHA-256 | `c87720f4db1f1d3e809e60bccfdfc0c3b3a7909e36e60f54bec737594fd02e0f` |

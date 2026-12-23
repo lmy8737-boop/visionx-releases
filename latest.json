@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 47,
-  "versionName": "0.4.26",
-  "tag": "v0.4.26",
-  "publishedAt": "2026-12-22",
-  "changelog": "新片库：首页、电影、剧集、动画、更多，极空间、夸克、本地同一套布局；右侧筛选画质、评分、地区、主演、类型、年代；按演员找片；文件夹可指定类别。",
-  "apkName": "VisionX-0.4.26-75623272.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.26/VisionX-0.4.26-75623272.apk",
-  "sha256": "756232729de5f68d31d3d96fcc1a94649b0648dc07474b779c56f96f7e97bcbd",
-  "sizeBytes": 66091465
+  "versionCode": 48,
+  "versionName": "0.4.27",
+  "tag": "v0.4.27",
+  "publishedAt": "2026-12-23",
+  "changelog": "修复 VR 大片占满内存导致的闪退；DTS、DTS-HD、TrueHD 音轨可直接播放；短视频左右两侧箭头翻页；影院换片更稳；安装包缩小到 27 MB。",
+  "apkName": "VisionX-0.4.27-c87720f4.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.27/VisionX-0.4.27-c87720f4.apk",
+  "sha256": "c87720f4db1f1d3e809e60bccfdfc0c3b3a7909e36e60f54bec737594fd02e0f",
+  "sizeBytes": 26812764
 }
