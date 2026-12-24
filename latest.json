@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 54,
-  "versionName": "0.4.33",
-  "tag": "v0.4.33",
+  "versionCode": 55,
+  "versionName": "0.4.34",
+  "tag": "v0.4.34",
   "publishedAt": "2026-12-24",
-  "changelog": "远近拉到最远，人脸不再变瘦变形。私人影库的编号识别更准，VR 片点开直接进 VR。影厅和环境图放进同一个公共文件夹，几个应用共用，不再重复下载。「云海空岛」换成更清晰的第二版，自动更新，暖光影厅也更清楚。修复影厅里点「关闭漂移」会退出的问题。",
-  "apkName": "VisionX-0.4.33-30a21248.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.33/VisionX-0.4.33-30a21248.apk",
-  "sha256": "30a2124868488f9a73d70cc03e4f98e7795605996352fab11431997d014fb622",
-  "sizeBytes": 27081196
+  "changelog": "换影厅不再闪一下默认影厅：灯光渐暗，影片不停，银幕滑到新位置，新影厅再亮起来，下载过的影厅提前备好。看片时点「^」就能收藏，所有来源、直播和本机视频都有，窗口、影院、VR 里也都有。声音从蓝牙耳机播出时，控制条最右端亮一颗小蓝点。",
+  "apkName": "VisionX-0.4.34-356c61e5.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.34/VisionX-0.4.34-356c61e5.apk",
+  "sha256": "356c61e5204a06c3cd52e3864acf2c855df70c48b1bededf502e7f66e4eb36e0",
+  "sizeBytes": 27124116
 }
