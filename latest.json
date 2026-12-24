@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 53,
-  "versionName": "0.4.32",
-  "tag": "v0.4.32",
-  "publishedAt": "2026-12-23",
-  "changelog": "私人影库可以加密码锁，默认关闭，在「我的 → 设置 → 私人影库密码」打开。",
-  "apkName": "VisionX-0.4.32-95d74321.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.32/VisionX-0.4.32-95d74321.apk",
-  "sha256": "95d74321125ec3274ddb946f2ccb7b1e62bfa5d870d764efb5ec130b1067f3ff",
-  "sizeBytes": 27059388
+  "versionCode": 54,
+  "versionName": "0.4.33",
+  "tag": "v0.4.33",
+  "publishedAt": "2026-12-24",
+  "changelog": "远近拉到最远，人脸不再变瘦变形。私人影库的编号识别更准，VR 片点开直接进 VR。影厅和环境图放进同一个公共文件夹，几个应用共用，不再重复下载。「云海空岛」换成更清晰的第二版，自动更新，暖光影厅也更清楚。修复影厅里点「关闭漂移」会退出的问题。",
+  "apkName": "VisionX-0.4.33-30a21248.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.33/VisionX-0.4.33-30a21248.apk",
+  "sha256": "30a2124868488f9a73d70cc03e4f98e7795605996352fab11431997d014fb622",
+  "sizeBytes": 27081196
 }
