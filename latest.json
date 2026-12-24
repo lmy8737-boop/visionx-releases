@@ -1,13 +1,13 @@
 {
   "appName": "VisionX",
   "packageName": "cn.orbit.pilimr",
-  "versionCode": 56,
-  "versionName": "0.4.35",
-  "tag": "v0.4.35",
+  "versionCode": 57,
+  "versionName": "0.4.36",
+  "tag": "v0.4.36",
   "publishedAt": "2026-12-24",
-  "changelog": "任何网页里的视频都能用 Vision 播放：播放器嵌在别家网站的框里也认得出，几个视频差不多大时点一下就进。点了就开始放，退出回到网页原来的位置。常用网站新增央视网、搜狐视频、抖音、TED 等。",
-  "apkName": "VisionX-0.4.35-a432f549.apk",
-  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.35/VisionX-0.4.35-a432f549.apk",
-  "sha256": "a432f549132ddbec3c203ac7fee4000e69bda5af4fefa63b0abb331e2aefc0af",
-  "sizeBytes": 27170376
+  "changelog": "优酷、爱奇艺、芒果 TV、咪咕直接打开电脑版，不再要求下载客户端，并有选集、相关、评论左右翼。新增咪咕和低端影视。换影厅时影片不动，影片占满银幕。",
+  "apkName": "VisionX-0.4.36-d04877a1.apk",
+  "apkUrl": "https://github.com/lmy8737-boop/visionx-releases/releases/download/v0.4.36/VisionX-0.4.36-d04877a1.apk",
+  "sha256": "d04877a1f006f933f7294c781171af1ec916b8e55578e282412dee62bc5f0eb8",
+  "sizeBytes": 27204760
 }
